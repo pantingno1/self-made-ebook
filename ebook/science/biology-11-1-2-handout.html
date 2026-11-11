@@ -1,0 +1,2354 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高中選修生物(一) 1-2 細胞的構造與功能 互動講義</title>
+  <meta name="ebook:subject" content="science">
+  <meta name="ebook:grade" content="11">
+  <meta name="ebook:type" content="handout">
+  <meta name="ebook:pages" content="21">
+  <meta name="ebook:summary" content="高中選修生物（一）1-2 細胞的構造與功能 旗艦互動講義（全21頁 舒展大字版，含44張全彩高解析顯微與立體解剖圖、題題詳細解析與手寫作答框）。核心內容包含：1-2.1 細胞膜研究史（歐弗頓、戈特、戴夫森三明治、羅伯森、弗萊細胞融合、辛格流體鑲嵌模型）、細胞膜成分（磷脂雙層、運輸/受體/酵素/辨識蛋白、寡醣與膽固醇）、物質進出方式（簡單擴散、促進性擴散、主動運輸Na+-K+幫浦、胞吞胞吐）、滲透作用與動植物細胞高低張水分子變化、滲透壓與膨壓；1-2.2 細胞核（核膜、核孔、核質、核仁rRNA）；1-2.3 細胞質與胞器（內質網、高基氏體、溶體與細胞自噬諾獎、過氧化體、液泡、粒線體、葉綠體、細胞骨架微管微絲中間絲、中心體、核糖體、內膜系統路徑）；1-2.4 植物細胞壁與原生質絲；1-2.5 細胞構造功能整合與動植物原核全景比較；課後演練單選、多選及非選細胞構造題組全題解析。支援點擊顯答、答案全顯、四色塗鴉板書、圖片高解析彈窗放大檢視與雙模式純淨A4列印。">
+  <style>
+    /* RESET & BASE */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: #1e293b;
+      line-height: 1.55;
+      padding-top: 56px;
+    }
+
+    /* CLASSROOM TOOLBAR */
+    .classroom-toolbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 48px;
+      background: #1e293b;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 16px;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+    }
+    .tb-btn {
+      background: #334155;
+      color: #f8fafc;
+      border: 1px solid #475569;
+      padding: 5px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+      text-decoration: none;
+    }
+    .tb-btn:hover { background: #475569; border-color: #64748b; }
+    .tb-btn.active { background: #0284c7; border-color: #38bdf8; font-weight: bold; }
+    .tb-btn.revealed { background: #16a34a; border-color: #4ade80; }
+
+    /* PEN PALETTE */
+    .pen-palette {
+      position: fixed;
+      top: 52px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+      border-radius: 20px;
+      padding: 4px 12px;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      z-index: 999;
+    }
+    .pen-color-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1px #cbd5e1;
+      transition: transform 0.15s;
+    }
+    .pen-color-dot:hover { transform: scale(1.2); }
+    .pen-color-dot.active { box-shadow: 0 0 0 2px #0284c7; transform: scale(1.15); }
+
+    /* JUMP MENU */
+    .toc-menu {
+      position: fixed;
+      top: 48px;
+      right: 16px;
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      width: 280px;
+      max-height: 80vh;
+      overflow-y: auto;
+      padding: 8px 0;
+      display: none;
+      z-index: 1001;
+    }
+    .toc-menu.show { display: block; }
+    .toc-menu a {
+      display: block;
+      padding: 7px 16px;
+      font-size: 13px;
+      color: #334155;
+      text-decoration: none;
+      transition: background 0.12s;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .toc-menu a:hover { background: #f1f5f9; color: #0284c7; font-weight: 600; }
+
+    /* A4 PAGE SPEC */
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      max-height: 297mm;
+      margin: 0 auto 20px;
+      background: #ffffff;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+      padding: 13mm 15mm 11mm;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .page-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* HEADER & FOOTER */
+    .page-header {
+      border-bottom: 2px solid #0284c7;
+      padding-bottom: 4px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .title-main { font-size: 13pt; font-weight: bold; color: #0f172a; }
+    .subtitle { font-size: 9.5pt; color: #0284c7; font-weight: 600; }
+    .page-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 4px;
+      margin-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5pt;
+      color: #64748b;
+    }
+
+    /* SECTION & TYPOGRAPHY */
+    .section-title {
+      font-size: 11pt;
+      font-weight: bold;
+      color: #0369a1;
+      background: #f0f9ff;
+      border-left: 4px solid #0284c7;
+      padding: 3px 8px;
+      margin: 5px 0 4px;
+      border-radius: 0 4px 4px 0;
+    }
+    .subsection-title {
+      font-size: 10pt;
+      font-weight: bold;
+      color: #0f766e;
+      margin: 4px 0 2px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* TABLES */
+    table.content-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.5pt;
+      line-height: 1.42;
+      margin: 4px 0;
+    }
+    table.content-table th, table.content-table td {
+      border: 1px solid #cbd5e1;
+      padding: 4px 7px;
+      vertical-align: middle;
+    }
+    table.content-table th {
+      background: #f1f5f9;
+      font-weight: bold;
+      color: #1e293b;
+      text-align: center;
+    }
+    table.content-table tr:nth-child(even) td { background: #fafafa; }
+
+    /* CONCEPT BOXES & CALLOUTS */
+    .concept-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 6px 10px;
+      margin: 4px 0;
+      font-size: 9.5pt;
+      line-height: 1.48;
+    }
+    .concept-box.info {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+      color: #166534;
+    }
+    .concept-box.warn {
+      background: #fffbeb;
+      border-color: #fde68a;
+      color: #92400e;
+    }
+    .concept-box.purple {
+      background: #faf5ff;
+      border-color: #e9d5ff;
+      color: #6b21a8;
+    }
+
+    /* GRID LAYOUTS */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 4px 0;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      margin: 4px 0;
+    }
+
+    /* FIGURES & IMAGES */
+    .fig-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      background: #fff;
+      padding: 4px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+    }
+    .fig-card img {
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+      cursor: zoom-in;
+      border-radius: 4px;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .fig-card img:hover {
+      box-shadow: 0 0 0 2px #0284c7;
+    }
+    .fig-caption {
+      font-size: 8.5pt;
+      color: #475569;
+      font-weight: bold;
+      margin-top: 3px;
+    }
+
+    /* INTERACTIVE ANSWER WORDS */
+    .ans-word {
+      display: inline-block;
+      min-width: 48px;
+      color: transparent;
+      border-bottom: 1.5px solid #0284c7;
+      text-align: center;
+      font-weight: bold;
+      padding: 0 4px;
+      cursor: pointer;
+      user-select: none;
+      transition: color 0.15s, background-color 0.15s;
+    }
+    .ans-word:hover { background-color: #e0f2fe; }
+    .ans-word.revealed,
+    body.show-all-answers .ans-word {
+      color: #dc2626 !important;
+      user-select: auto;
+    }
+
+    /* QA BRACKETS FOR CHOICE QUESTIONS */
+    .qa-bracket {
+      display: inline-block;
+      color: transparent;
+      font-weight: bold;
+      min-width: 28px;
+      text-align: center;
+      cursor: pointer;
+      border-bottom: 1px dashed #dc2626;
+      user-select: none;
+      transition: color 0.15s;
+    }
+    .qa-bracket:hover { background-color: #fee2e2; }
+    .qa-bracket.revealed,
+    body.show-all-answers .qa-bracket {
+      color: #dc2626 !important;
+      user-select: auto;
+    }
+
+    /* QUESTION ITEM & SOLUTION BOX */
+    .qa-item {
+      margin-bottom: 7px;
+      padding: 5px 8px;
+      background: #ffffff;
+      border-radius: 5px;
+      border-left: 3px solid transparent;
+      cursor: pointer;
+      transition: background 0.12s;
+    }
+    .qa-item:hover {
+      background: #f8fafc;
+      border-left-color: #0284c7;
+    }
+    .qa-qstem {
+      font-size: 10pt;
+      font-weight: 500;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+    .qa-options {
+      margin-top: 3px;
+      font-size: 9.5pt;
+      color: #334155;
+      line-height: 1.45;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .calc-solution {
+      display: none;
+      margin-top: 5px;
+      padding: 6px 10px;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 4px;
+      font-size: 9pt;
+      color: #991b1b;
+      line-height: 1.45;
+    }
+    .calc-solution.revealed,
+    body.show-all-answers .calc-solution {
+      display: block;
+    }
+
+    /* HANDWRITE ANSWER BOX (FOR ESSAY / P.21) */
+    .ans-box-handwrite {
+      background: #ffffff;
+      border: 1px dashed #94a3b8;
+      border-radius: 6px;
+      padding: 8px 12px;
+      margin-top: 6px;
+      min-height: 60px;
+      cursor: pointer;
+    }
+    .ans-text-reveal {
+      color: transparent;
+      font-size: 9.5pt;
+      line-height: 1.55;
+      user-select: none;
+      transition: color 0.15s;
+    }
+    .ans-text-reveal * {
+      color: inherit !important;
+    }
+    .ans-box-handwrite.revealed .ans-text-reveal,
+    body.show-all-answers .ans-box-handwrite .ans-text-reveal {
+      color: #dc2626 !important;
+      font-weight: normal;
+      user-select: auto;
+    }
+    .ans-box-handwrite.revealed .ans-text-reveal strong,
+    body.show-all-answers .ans-box-handwrite .ans-text-reveal strong {
+      font-weight: bold;
+    }
+
+    /* CANVAS FOR PEN */
+    .drawing-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 100;
+    }
+    body.pen-active .drawing-canvas {
+      pointer-events: auto;
+      cursor: crosshair;
+    }
+
+    /* IMAGE MODAL */
+    .img-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .img-modal.active { display: flex; }
+    .img-modal img {
+      max-width: 92vw;
+      max-height: 90vh;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 8px;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .img-modal-caption {
+      position: absolute;
+      bottom: 16px;
+      color: #f8fafc;
+      font-size: 14px;
+      background: rgba(0,0,0,0.6);
+      padding: 6px 16px;
+      border-radius: 20px;
+    }
+    .img-modal-close {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      color: #fff;
+      font-size: 32px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* PRINT RULES */
+    @media print {
+      body {
+        background: #fff;
+        padding-top: 0;
+      }
+      .classroom-toolbar, .pen-palette, .toc-menu, .drawing-canvas, .img-modal {
+        display: none !important;
+      }
+      .page {
+        margin: 0 !important;
+        padding: 10mm 12mm 8mm !important;
+        page-break-after: always !important;
+        page-break-inside: avoid !important;
+        box-shadow: none !important;
+        max-height: none !important;
+        height: 297mm !important;
+      }
+      .ans-word {
+        color: transparent !important;
+        border-bottom: 1px solid #000 !important;
+      }
+      .qa-bracket {
+        color: transparent !important;
+      }
+      .calc-solution {
+        display: none !important;
+      }
+      .ans-box-handwrite .ans-text-reveal {
+        color: transparent !important;
+      }
+      .ans-box-handwrite .ans-text-reveal * {
+        color: transparent !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+  <!-- PAGE 1 -->
+  <div class="page" id="page-1">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 細胞膜特性與科學研究史 (一)</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.1】細胞膜的特性與科學探索歷程</div>
+
+      <div class="concept-box info">
+        <p><strong>🌟 細胞膜的核心定義：</strong>細胞膜（Cell membrane）為所有活細胞皆具備的構造，主要功能為分隔細胞內部與外部環境，維持內部恆定。細胞膜具有<span class="ans-word" onclick="toggleAns(this, event)">選擇性通透</span>（Selective permeability）的關鍵特性，能精密管制各種離子與營養物質進出細胞。</p>
+      </div>
+
+      <div class="subsection-title">一、細胞膜構造的科學探索史 (一)</div>
+      <table class="content-table">
+        <thead>
+          <tr>
+            <th style="width:14%;">年代</th>
+            <th style="width:20%;">科學家</th>
+            <th style="width:40%;">實驗設計或觀察流程</th>
+            <th style="width:26%;">關鍵推論與貢獻</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="text-align:center; font-weight:bold;">1895 年</td>
+            <td><strong>歐弗頓<br>(Overton)</strong></td>
+            <td>研究各種溶質穿透植物細胞的速率，發現<strong>脂溶性物質</strong>比水溶性物質更容易且快速地穿透細胞膜。</td>
+            <td>推論：<br>「<span class="ans-word" onclick="toggleAns(this, event)">細胞膜由脂質組成</span>」</td>
+          </tr>
+          <tr>
+            <td style="text-align:center; font-weight:bold;">1925 年</td>
+            <td><strong>戈特 (Gorter) &<br>格蘭道爾 (Grendel)</strong></td>
+            <td>用有機溶劑（丙酮）萃取<strong>哺乳類成熟紅血球</strong>（無細胞核與膜狀胞器）的脂質成分，使其在水面上鋪平形成<strong>單分子層薄膜</strong>，精確測量表面積。</td>
+            <td>發現單層脂質總面積與紅血球總表面積比值約為 <strong>2 : 1</strong>。<br>推論：<br>「<span class="ans-word" onclick="toggleAns(this, event)">細胞膜為脂雙層結構</span>」</td>
+          </tr>
+          <tr>
+            <td style="text-align:center; font-weight:bold;">1935 年</td>
+            <td><strong>戴夫森 (Davson) &<br>丹尼爾利 (Danielli)</strong></td>
+            <td>測量活細胞膜的表面張力，發現細胞膜與水的親和力<strong>遠大於</strong>純脂質人工膜與水的親和力。</td>
+            <td>推論脂質膜兩側覆蓋著親水性蛋白質，提出：<br>「<span class="ans-word" onclick="toggleAns(this, event)">蛋白質—脂質—蛋白質</span>」之<strong>三明治模型</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-2" style="margin-top:6px;">
+        <div class="concept-box">
+          <div style="font-weight:bold; color:#0369a1; margin-bottom:3px;">🔬 戈特實驗的巧妙設計邏輯：</div>
+          <p style="font-size:9pt; line-height:1.45;">為何選擇成熟紅血球？因哺乳類成熟紅血球<strong>不含細胞核與其他膜狀胞器</strong>，萃取出的脂質 100% 來自細胞膜！若計算出的單分子脂質面積恰為細胞表面積的 <strong>2 倍</strong>，證明細胞膜必然由<strong>雙層脂質</strong>排列而成。</p>
+        </div>
+        <div class="concept-box">
+          <div style="font-weight:bold; color:#b45309; margin-bottom:3px;">🥪 戴夫森三明治模型之假說核心：</div>
+          <p style="font-size:9pt; line-height:1.45;">戴夫森與丹尼爾利認為：親水性蛋白質像兩片土司般均勻平鋪於內外兩側表面，疏水性的脂雙層則像夾心內餡夾於正中間。但此模型無法解釋水溶性分子如何快速穿透，且忽略了膜蛋白在熱力學上的構型穩定度。</p>
+        </div>
+      </div>
+
+      <div class="concept-box purple" style="margin-top:4px;">
+        <strong>💡 觀念即時通：</strong>點擊上方畫底線處即可查看推論關鍵詞。請思考：若改用真核酵母菌進行脂質萃取鋪展，測得的單層面積與細胞膜表面積比值會大於還是小於 2？（答案：<span class="ans-word" onclick="toggleAns(this, event)">遠大於 2</span>，因為酵母菌體內含有粒線體、內質網等豐富的胞器膜脂質！）
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 1 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page-2">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 細胞膜特性與科學研究史 (二)</div>
+      </div>
+
+      <div class="subsection-title">一、細胞膜構造的科學探索史 (二) 流體鑲嵌模型的誕生</div>
+
+      <table class="content-table">
+        <thead>
+          <tr>
+            <th style="width:14%;">年代</th>
+            <th style="width:20%;">科學家</th>
+            <th style="width:38%;">實驗設計與顯微技術突破</th>
+            <th style="width:28%;">推論與科學結論</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="text-align:center; font-weight:bold;">1959 年</td>
+            <td><strong>羅伯森<br>(Robertson)</strong></td>
+            <td>利用<strong>超薄切片技術</strong>與穿透式電子顯微鏡（TEM），觀察到細胞膜呈現「<span class="ans-word" onclick="toggleAns(this, event)">暗—明—暗</span>」的三層軌道結構（厚約 7~8 nm）。</td>
+            <td>1. 證實膜兩側電子密度高（暗層為蛋白質與親水端），中間低（疏水脂鏈）。<br>2. 支持三明治模型，但誤認為蛋白質位置固定靜止。</td>
+          </tr>
+          <tr>
+            <td style="text-align:center; font-weight:bold;">1970 年</td>
+            <td><strong>弗萊 (Frye) &<br>埃丁 (Edidin)</strong></td>
+            <td>利用<strong>紅色與綠色螢光抗體</strong>分別標記人類與小鼠細胞特有的膜蛋白，藉由病毒介導誘導兩細胞融合。融合初期紅綠螢光分立兩半，40分鐘（37℃）後紅綠螢光完全均勻混合。</td>
+            <td>推翻了三明治模型靜止不動的結論，強力證實：<br>「<span class="ans-word" onclick="toggleAns(this, event)">膜上蛋白質具有流動性</span>」</td>
+          </tr>
+          <tr>
+            <td style="text-align:center; font-weight:bold;">1972 年</td>
+            <td><strong>辛格 (Singer) &<br>尼克森 (Nicolson)</strong></td>
+            <td>採用<strong>冰凍蝕刻法（Freeze-etching）</strong>將細胞急凍後用刀刃劈裂，膜沿疏水性內部裂開成內外兩半層，電顯下清晰見到凸起的蛋白質顆粒鑲嵌於膜內。</td>
+            <td>正式提出現今普遍公認的：<br>「<span class="ans-word" onclick="toggleAns(this, event)">流體鑲嵌模型</span>」<br>(Fluid Mosaic Model)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid-3" style="margin-top:6px;">
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/超薄切片觀察細胞膜構造.png" alt="羅伯森超薄切片電子顯微圖">
+          <div class="fig-caption">▲ 羅伯森 TEM 暗-明-暗軌道結構</div>
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/細胞融合實驗.png" alt="人鼠細胞融合流動性實驗">
+          <div class="fig-caption">▲ 弗萊與埃丁人鼠細胞融合實驗</div>
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/冷凍蝕刻法.png" alt="冰凍蝕刻法剖析脂雙層內部">
+          <div class="fig-caption">▲ 辛格與尼克森冰凍蝕刻剖裂技術</div>
+        </div>
+      </div>
+
+      <div class="concept-box info" style="margin-top:4px;">
+        <strong>🧩 流體鑲嵌模型（Fluid Mosaic Model）的四大核心內涵：</strong>
+        <ol style="margin-left:18px; margin-top:2px;">
+          <li><strong>基質本體：</strong>由雙層磷脂質分子構成基本骨架，呈連續的流體脂雙層。</li>
+          <li><strong>鑲嵌狀態：</strong>膜蛋白如同冰山鑲嵌於海中，部分附於表面（周邊蛋白），部分貫穿或深嵌於脂雙層內（整合蛋白）。</li>
+          <li><strong>膽固醇調節：</strong>動物細胞膜富含膽固醇，低溫防凝固、高溫防過度流動，穩定膜狀態。</li>
+          <li><strong>不對稱性：</strong>寡醣鏈僅分佈於細胞外側，參與細胞識別與信號接收。</li>
+        </ol>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 2 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page" id="page-3">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 細胞膜成分 (一) 磷脂雙層與膜蛋白</div>
+      </div>
+
+      <div class="section-title">二、細胞膜的化學成分剖析 (一)</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="concept-box">
+          <div style="font-weight:bold; color:#0369a1; margin-bottom:2px;">1. 磷脂質（Phospholipid 脂雙層）：</div>
+          <ul style="margin-left:16px; font-size:9pt; line-height:1.45;">
+            <li><strong>兩性分子特性：</strong>具有親水性頭部（磷酸基）與疏水性尾部（兩條脂肪酸鏈）。在水溶液中自發排列成<strong>疏水端相對相接、親水端朝向內外兩側水溶液</strong>。</li>
+            <li><strong>影響膜流動性的因素：</strong>
+              <br>① <strong>不飽和脂肪酸比例：</strong>含雙鍵彎曲結構，比例愈高膜流動性愈<span class="ans-word" onclick="toggleAns(this, event)">大</span>（防凍）。
+              <br>② <strong>溫度：</strong>溫度愈高流動性愈高。
+              <br>③ <strong>膽固醇含量：</strong>具雙向穩定調節功能。</li>
+            <li><strong>生物膜統稱：</strong>核膜、內質網、高基氏體等膜構造與細胞膜構造基本相同，通稱<span class="ans-word" onclick="toggleAns(this, event)">生物膜</span>。</li>
+          </ul>
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/細胞膜的流體鑲嵌模型.png" alt="細胞膜流體鑲嵌模型圖解">
+          <div class="fig-caption">▲ 圖 1-4 細胞膜的流體鑲嵌立體模型（點擊放大）</div>
+        </div>
+      </div>
+
+      <div class="subsection-title">2. 膜蛋白的功能多樣性 (一)：運輸蛋白與受體蛋白</div>
+
+      <table class="content-table">
+        <thead>
+          <tr>
+            <th style="width:16%;">蛋白質種類</th>
+            <th style="width:28%;">實體圖解示意</th>
+            <th style="width:34%;">功能與作用機制</th>
+            <th style="width:22%;">代表性範例</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>運輸蛋白<br>(Transport)</strong><br><span style="font-size:8.5pt; color:#64748b;">(通道蛋白 / 載體蛋白)</span></td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/運輸蛋白.png" alt="運輸蛋白圖解" style="max-height:85px; width:auto; cursor:zoom-in;">
+            </td>
+            <td>
+              • <strong>通道蛋白：</strong>形成貫穿膜的親水孔道，允許特定離子快速通過。<br>
+              • <strong>載體蛋白：</strong>與特定分子結合後引發<strong>蛋白質構形改變</strong>，將物質送至對側。
+            </td>
+            <td>
+              • <span class="ans-word" onclick="toggleAns(this, event)">Na+/K+ 通道</span><br>
+              • 水孔蛋白 (AQP)<br>
+              • <span class="ans-word" onclick="toggleAns(this, event)">葡萄糖載體</span> (GLUT)
+            </td>
+          </tr>
+          <tr>
+            <td><strong>受體蛋白<br>(Receptor)</strong></td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/受體蛋白.png" alt="受體蛋白圖解" style="max-height:85px; width:auto; cursor:zoom-in;">
+            </td>
+            <td>
+              膜外側具有<strong>專一性結合位點</strong>，能與胞外特定化學訊號分子（配體，如水溶性激素、神經傳導物）結合，經由跨膜構型轉換將訊息傳遞進細胞內（訊息傳導）。
+            </td>
+            <td>
+              • <span class="ans-word" onclick="toggleAns(this, event)">胰島素受體</span><br>
+              • 腎上腺素受體<br>
+              • 神經乙醯膽鹼受體
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="concept-box info" style="margin-top:4px;">
+        <strong>🔑 關鍵觀念提點：</strong>脂溶性小分子（如固醇類性激素）可直接穿透細胞膜，其受體大多位於<strong>細胞質或細胞核內</strong>；而水溶性大分子激素（如胰島素、昇糖素）無法穿透脂雙層，其受體必然位於<strong>細胞膜表面</strong>！
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 3 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div class="page" id="page-4">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 細胞膜成分 (二) 酵素、辨識蛋白、醣類與膽固醇</div>
+      </div>
+
+      <div class="subsection-title">2. 膜蛋白的功能多樣性 (二)：酵素蛋白與辨識蛋白</div>
+
+      <table class="content-table">
+        <thead>
+          <tr>
+            <th style="width:16%;">蛋白質種類</th>
+            <th style="width:26%;">結構圖示</th>
+            <th style="width:36%;">功能機制與生物學意義</th>
+            <th style="width:22%;">經典實例</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>酵素蛋白<br>(Enzyme)</strong></td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/酵素蛋白.png" alt="酵素蛋白圖解" style="max-height:80px; width:auto; cursor:zoom-in;">
+            </td>
+            <td>定錨鑲嵌於膜上，其活性位點面向細胞內或外，可<strong>催化膜表面的特定生化反應</strong>，使反應具有方向性與高度效率。</td>
+            <td>• <span class="ans-word" onclick="toggleAns(this, event)">ATP 合成酶</span>（粒線體與葉綠體膜）<br>• 小腸黏膜上的雙醣酶</td>
+          </tr>
+          <tr>
+            <td><strong>辨識蛋白<br>(Recognition)</strong></td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/辨識蛋白.png" alt="辨識蛋白圖解" style="max-height:80px; width:auto; cursor:zoom-in;">
+            </td>
+            <td>外側伸出特定支鏈與<strong>寡醣鏈</strong>結合形成<strong>醣蛋白</strong>，作為細胞身分身分標籤，負責<strong>辨識自我與非我細胞</strong>及細胞間相互辨認。</td>
+            <td>• <span class="ans-word" onclick="toggleAns(this, event)">ABO 血型抗原</span><br>• MHC 主要組織相容性複合物（器官移植排斥）</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="section-title">三、細胞膜的其他關鍵成分：醣類與膽固醇</div>
+
+      <div class="grid-2">
+        <div class="concept-box info">
+          <div style="font-weight:bold; color:#0369a1; margin-bottom:2px;">🍬 醣類（寡醣 Oligosaccharides）：</div>
+          <ul style="margin-left:16px; font-size:9pt; line-height:1.45;">
+            <li><strong>分佈位置：</strong><span class="ans-word" onclick="toggleAns(this, event)">僅分佈於細胞外側面</span>（細胞膜內質網與高基氏體腔內糖基化後外翻）。</li>
+            <li><strong>存在形式：</strong>與蛋白質結合為<strong>醣蛋白</strong>，或與磷脂結合為<strong>醣脂</strong>。</li>
+            <li><strong>生理功能：</strong>參與細胞身分識別、免疫防禦、細胞黏附及防止機械摩擦保護細胞表面。</li>
+          </ul>
+        </div>
+        <div class="concept-box warn">
+          <div style="font-weight:bold; color:#b45309; margin-bottom:2px;">🧪 膽固醇（Cholesterol）：</div>
+          <ul style="margin-left:16px; font-size:9pt; line-height:1.45;">
+            <li><strong>分佈範圍：</strong><span class="ans-word" onclick="toggleAns(this, event)">僅存在於動物細胞膜</span>（植物、真菌與細菌膜無膽固醇）。</li>
+            <li><strong>「溫度緩衝劑」效應：</strong>
+              <br>• <strong>高溫時：</strong>限制磷脂分子的劇烈熱運動，<span class="ans-word" onclick="toggleAns(this, event)">降低流動性</span>，防止膜解體。
+              <br>• <strong>低溫時：</strong>阻礙磷脂鏈緊密排列結晶，<span class="ans-word" onclick="toggleAns(this, event)">維持流動性</span>，防止膜凝固。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="concept-box purple" style="margin-top:6px;">
+        <strong>🧠 考點直擊總結：</strong>細胞膜的成分含量一般以<strong>脂質（磷脂雙層）</strong>與<strong>蛋白質</strong>為主（重量比約各佔一半，但分子數以磷脂佔絕大多數），其次為少量寡醣（約 2~10%）與動物細胞特有的膽固醇。所有圖片均支援點擊全螢幕放大！
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 4 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+
+  <!-- PAGE 5 -->
+  <div class="page" id="page-5">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 物質進出 (一) 被動運輸：簡單擴散 vs 促進性擴散</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.1】細胞膜的物質運輸機制 (一) 小分子運輸</div>
+
+      <div class="concept-box info">
+        <p><strong>🌟 小分子跨膜運輸的兩大準則：</strong>依據<strong>「是否消耗 ATP 能量」</strong>與<strong>「是否順著濃度梯度」</strong>，可劃分為<strong>被動運輸</strong>（順濃度、不耗能）與<strong>主動運輸</strong>（逆濃度、耗能、需幫浦蛋白）。凡依賴運輸蛋白協助者，其運輸速率隨濃度上升皆會出現<strong>「載體飽和現象」</strong>！</p>
+      </div>
+
+      <div class="subsection-title">一、被動運輸 (Passive transport)：不消耗 ATP，順濃度梯度（高濃度 → 低濃度）</div>
+
+      <div class="grid-2">
+        <!-- 簡單擴散 -->
+        <div class="fig-card" style="text-align:left; padding:8px;">
+          <div style="font-weight:bold; color:#0369a1; font-size:10.5pt; margin-bottom:4px; text-align:center;">
+            1. 簡單擴散 (Simple diffusion)
+          </div>
+          <div style="text-align:center; margin-bottom:4px;">
+            <img src="../images/biology-11-1-2-handout/簡單擴散.png" alt="簡單擴散圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:9pt; line-height:1.45; margin-left:14px;">
+            <li><strong>通透路徑：</strong>直接溶穿過磷脂質雙層之<strong>疏水性間隙</strong>。</li>
+            <li><strong>運輸蛋白：</strong><span class="ans-word" onclick="toggleAns(this, event)">不需要任何蛋白質協助</span>。</li>
+            <li><strong>特性：</strong>無專一性、無飽和現象，運輸速率與膜兩側濃度差呈<strong>線性正比</strong>。</li>
+            <li><strong>適用物質：</strong>
+              <br>① <strong>非極性氣態小分子：</strong><span class="ans-word" onclick="toggleAns(this, event)">O2、CO2</span>、N2（肺泡與微血管氣體交換）。
+              <br>② <strong>脂溶性小分子：</strong>甘油、<span class="ans-word" onclick="toggleAns(this, event)">脂肪酸、乙醇 (酒精)</span>、固醇類。
+              <br>③ <strong>極少量水分子</strong>（熱運動慢速穿透）。</li>
+          </ul>
+        </div>
+
+        <!-- 促進性擴散 (通道蛋白) -->
+        <div class="fig-card" style="text-align:left; padding:8px;">
+          <div style="font-weight:bold; color:#0f766e; font-size:10.5pt; margin-bottom:4px; text-align:center;">
+            2. 促進性擴散—通道蛋白 (Channel protein)
+          </div>
+          <div style="text-align:center; margin-bottom:4px;">
+            <img src="../images/biology-11-1-2-handout/促進性擴散-通道蛋白.png" alt="通道蛋白圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:9pt; line-height:1.45; margin-left:14px;">
+            <li><strong>通透路徑：</strong>由貫穿膜之蛋白質形成充滿水分的<strong>親水性通道</strong>。</li>
+            <li><strong>運輸蛋白：</strong>通道蛋白（如離子通道、水孔蛋白）。</li>
+            <li><strong>特性：</strong>具高度<strong>離子專一性</strong>（依離子大小與電荷過濾），部分具備開關閘門機制（受電位或神經傳導物控制）。</li>
+            <li><strong>適用物質：</strong>
+              <br>• <strong>帶電荷之無機離子：</strong><span class="ans-word" onclick="toggleAns(this, event)">Na+、K+、Ca2+、Cl-</span> 等（神經動作電位去極化即為 Na+ 通道開啟順流進入）。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="concept-box purple" style="margin-top:6px;">
+        <strong>💡 觀念釐清：</strong>帶電荷的離子（如 Na+）分子量雖小，但由於具有電荷且周圍會吸引水合分子，絕對<strong>無法</strong>以簡單擴散直接穿越疏水性脂雙層核心，必須 100% 仰賴膜蛋白通道！
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 5 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 6 -->
+  <div class="page" id="page-6">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 物質進出 (二) 載體蛋白擴散 vs 耗能主動運輸</div>
+      </div>
+
+      <div class="subsection-title">二、促進性擴散—載體蛋白 vs 耗能主動運輸 (Active transport)</div>
+
+      <div class="grid-2">
+        <!-- 載體蛋白 -->
+        <div class="fig-card" style="text-align:left; padding:7px;">
+          <div style="font-weight:bold; color:#0369a1; font-size:10pt; margin-bottom:3px; text-align:center;">
+            促進性擴散—載體蛋白 (Carrier)
+          </div>
+          <div style="text-align:center; margin-bottom:3px;">
+            <img src="../images/biology-11-1-2-handout/促進性擴散-載體蛋白.png" alt="載體蛋白圖解" style="max-height:90px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+            <li><strong>機制：</strong>溶質與專一性結合位點結合 → <strong>誘發載體構形翻轉</strong> → 將物質釋放至膜對側 → 載體恢復原狀。</li>
+            <li><strong>特性：</strong>順濃度梯度、<strong>不消耗 ATP</strong>、具受質飽和現象。</li>
+            <li><strong>運送物質：</strong><span class="ans-word" onclick="toggleAns(this, event)">葡萄糖、胺基酸</span>（紅血球吸收葡萄糖之 GLUT1 載體）。</li>
+          </ul>
+        </div>
+
+        <!-- 主動運輸 -->
+        <div class="fig-card" style="text-align:left; padding:7px;">
+          <div style="font-weight:bold; color:#b91c1c; font-size:10pt; margin-bottom:3px; text-align:center;">
+            主動運輸 (Active transport) 幫浦蛋白
+          </div>
+          <div style="text-align:center; margin-bottom:3px;">
+            <img src="../images/biology-11-1-2-handout/主動運輸.png" alt="主動運輸Na-K幫浦" style="max-height:90px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+            <li><strong>機制：</strong><span class="ans-word" onclick="toggleAns(this, event)">逆濃度梯度</span>（低 → 高），<strong>必須直接消耗 ATP</strong> 水解能量，驅動蛋白質構形改變進行泵送。</li>
+            <li><strong>幫浦特質：</strong>幫浦蛋白本身即為<strong>ATP 水解酶</strong>。</li>
+            <li><strong>生理意義：</strong>維持細胞內外巨大離子濃度差與靜止膜電位。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subsection-title">三、主動運輸的代表性經典實例</div>
+
+      <div class="grid-2" style="margin-top:2px;">
+        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+          <strong>1. 鈉鉀幫浦 (Na+-K+ pump)：</strong>
+          <ul style="margin-left:16px; margin-top:2px;">
+            <li>動物細胞最重要的跨膜幫浦，每消耗 1 分子 ATP：
+              <br>• 向胞外泵出 <span class="ans-word" onclick="toggleAns(this, event)">3 個 Na+</span>
+              <br>• 向胞內泵入 <span class="ans-word" onclick="toggleAns(this, event)">2 個 K+</span>
+            </li>
+            <li><strong>結果：</strong>細胞外維持高 Na+、細胞內維持高 K+（外鈉內鉀）。</li>
+          </ul>
+        </div>
+
+        <div class="fig-card" style="flex-direction:row; justify-content:space-between; padding:6px;">
+          <div style="flex:1; text-align:left; font-size:9pt; line-height:1.42;">
+            <strong>2. 質子幫浦 (H+ pump)：</strong>
+            <p>植物、真菌、細菌細胞膜及粒線體內膜重要幫浦。利用 ATP 能量將 H+ 泵往胞外或膜間隙，建立<strong>跨膜質子濃度與電位梯度</strong>，作為次級共運輸的驅動力。</p>
+          </div>
+          <img src="../images/biology-11-1-2-handout/質子幫浦.png" alt="質子幫浦圖解" style="max-height:85px; width:auto; cursor:zoom-in; margin-left:6px;">
+        </div>
+      </div>
+
+      <div class="concept-box warn" style="margin-top:4px;">
+        <strong>⚠️ 考試高頻實例補充：</strong>海帶細胞逆濃度從海水大量吸收<span class="ans-word" onclick="toggleAns(this, event)">碘離子 (I-)</span>；植物根毛細胞逆濃度吸收土壤中的<span class="ans-word" onclick="toggleAns(this, event)">無機鹽離子</span>（如硝酸根、鉀離子），皆屬於經典的<strong>主動運輸</strong>！
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 6 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 7 -->
+  <div class="page" id="page-7">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 物質進出 (三) 大分子進出：胞吞作用與胞吐作用</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.1】細胞膜的物質運輸機制 (二) 大分子與顆粒運輸</div>
+
+      <div class="concept-box info">
+        <p><strong>🌟 大分子運輸本質：</strong>蛋白質、多醣、核酸、顆粒性病原體（細菌、病毒）無法穿過蛋白質通道，必須依賴<strong>細胞膜動態形變、包夾、融合與斷裂</strong>形成囊泡（Vesicle）進出細胞。全程皆<strong>需要消耗 ATP 能量</strong>！</p>
+      </div>
+
+      <div class="subsection-title">一、胞吞作用 (Endocytosis)：物質由細胞膜包裹進入細胞</div>
+
+      <div class="grid-3">
+        <!-- 吞噬作用 -->
+        <div class="fig-card">
+          <div style="font-weight:bold; color:#0369a1; font-size:9.5pt;">① 吞噬作用 (Phagocytosis)</div>
+          <img src="../images/biology-11-1-2-handout/胞吞作用-吞噬作用.png" alt="吞噬作用圖解" style="max-height:88px; width:auto; cursor:zoom-in;">
+          <p style="font-size:8.5pt; text-align:left; line-height:1.38; margin-top:3px;">
+            • <strong>對象：</strong>固體顆粒、細菌。<br>
+            • <strong>特徵：</strong>細胞伸出<span class="ans-word" onclick="toggleAns(this, event)">偽足</span>包裹，形成大型吞噬泡（食泡），與<strong>溶體融合</strong>消化。<br>
+            • <strong>實例：</strong>變形蟲攝食、巨噬細胞吞細菌。
+          </p>
+        </div>
+
+        <!-- 胞飲作用 -->
+        <div class="fig-card">
+          <div style="font-weight:bold; color:#0f766e; font-size:9.5pt;">② 胞飲作用 (Pinocytosis)</div>
+          <img src="../images/biology-11-1-2-handout/胞吞作用-胞飲作用.png" alt="胞飲作用圖解" style="max-height:88px; width:auto; cursor:zoom-in;">
+          <p style="font-size:8.5pt; text-align:left; line-height:1.38; margin-top:3px;">
+            • <strong>對象：</strong>細胞外液及溶解之養分。<br>
+            • <strong>特徵：</strong>細胞膜向內<strong>微小凹陷</strong>，非專一性吞入液滴。<br>
+            • <strong>實例：</strong>小腸絨毛微血管內皮攝物、卵細胞攝取母體營養。
+          </p>
+        </div>
+
+        <!-- 受體媒介胞吞 -->
+        <div class="fig-card">
+          <div style="font-weight:bold; color:#b45309; font-size:9.5pt;">③ 受體媒介胞吞作用</div>
+          <img src="../images/biology-11-1-2-handout/受體媒介胞吞作用.png" alt="受體媒介胞吞圖解" style="max-height:88px; width:auto; cursor:zoom-in;">
+          <p style="font-size:8.5pt; text-align:left; line-height:1.38; margin-top:3px;">
+            • <strong>對象：</strong>特定低濃度大分子。<br>
+            • <strong>特徵：</strong>具<strong>高度專一性膜受體</strong>，結合後引發被囊小泡內陷。<br>
+            • <strong>實例：</strong>肝細胞攝取 LDL 膽固醇、流感病毒入侵宿主細胞。
+          </p>
+        </div>
+      </div>
+
+      <div class="subsection-title" style="margin-top:6px;">二、胞吐作用 (Exocytosis)：囊泡與細胞膜融合外排</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+          <strong>機制與作用流程：</strong>
+          <ol style="margin-left:18px; margin-top:2px;">
+            <li>細胞內高基氏體修飾加工後包裹大分子形成<strong>分泌囊泡</strong>。</li>
+            <li>囊泡藉由細胞骨架微管與運動蛋白協助，移動至細胞膜內側。</li>
+            <li>囊泡膜與細胞膜<strong>融合開口</strong>，將內含物釋放至細胞外。</li>
+            <li><strong>結果：</strong>內含物排出，囊泡膜成為細胞膜一部分（<span class="ans-word" onclick="toggleAns(this, event)">補充增大細胞膜面積</span>）。</li>
+          </ol>
+          <div style="margin-top:4px;">
+            <strong>經典實例：</strong><span class="ans-word" onclick="toggleAns(this, event)">胰島分泌胰島素</span>、神經突觸小泡釋放乙醯膽鹼、植物細胞外泌細胞壁果膠與半纖維素。
+          </div>
+        </div>
+
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/胞吐作用.png" alt="胞吐作用圖解" style="max-height:115px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 胞吐作用動態融合機制（點擊放大）</div>
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 7 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 8 -->
+  <div class="page" id="page-8">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 物質進出 (四) 滲透作用、水孔蛋白與滲透壓</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.1】水分子跨膜運輸：滲透作用與滲透壓</div>
+
+      <div class="grid-2">
+        <div class="concept-box info">
+          <strong>💧 1. 滲透作用 (Osmosis) 定義：</strong>
+          <p style="font-size:9pt; line-height:1.45; margin-top:2px;">水分子通過<strong>選擇通透性膜（半透膜）</strong>的物理擴散現象。屬於被動運輸，<strong>不消耗 ATP</strong>。<br>
+          • <strong>移動方向：</strong>水多處（低溶質濃度 / 低滲透壓）&rarr; 水少處（高溶質濃度 / 高滲透壓）。</p>
+          <div style="text-align:center; margin-top:4px;">
+            <img src="../images/biology-11-1-2-handout/滲透作用.png" alt="滲透作用圖解" style="max-height:80px; width:auto; cursor:zoom-in;">
+          </div>
+        </div>
+
+        <div class="concept-box">
+          <strong>⚡ 2. 水分子進出細胞的兩大途徑：</strong>
+          <div style="text-align:center; margin-bottom:4px;">
+            <img src="../images/biology-11-1-2-handout/水分子進出細胞方式.png" alt="水分子進出途徑圖解" style="max-height:80px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+            <li><strong>途徑 A 簡單擴散：</strong>穿透磷脂雙層間隙，<span class="ans-word" onclick="toggleAns(this, event)">速度緩慢</span>（水為極性分子）。</li>
+            <li><strong>途徑 B 促進性擴散：</strong>經由<span class="ans-word" onclick="toggleAns(this, event)">水孔蛋白</span>（Aquaporin），<span class="ans-word" onclick="toggleAns(this, event)">速度極快</span>（紅血球、腎小管上皮再吸收水）。1988 年艾格瑞 (Peter Agre) 發現榮獲諾獎。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subsection-title">3. 滲透壓 (Osmotic pressure) 與張力 (Tonicity) 的精準剖析</div>
+
+      <div class="grid-2">
+        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+          <strong>🧪 滲透壓定義與公式：</strong>
+          <p>在 U 型管中以半透膜隔開，水分自低濃度側向高濃度側淨滲透，當達到動態平衡不再上升時，兩側液柱高度差產生之靜水壓稱為<strong>滲透壓（( P = h 	imes d )）</strong>。</p>
+          <ul style="margin-left:16px; margin-top:2px;">
+            <li>滲透壓大小與<strong>全部溶質粒子總濃度成正比</strong>。</li>
+            <li><strong>純水滲透壓為 0</strong>；高滲透壓溶液代表溶質總濃度較高。</li>
+          </ul>
+        </div>
+
+        <div class="concept-box warn" style="font-size:9pt; line-height:1.45;">
+          <strong>⚖️ 滲透壓 vs 張力關鍵區別（常考！）：</strong>
+          <table class="content-table" style="margin-top:2px; font-size:8.5pt;">
+            <tr>
+              <th>比較項目</th>
+              <th>滲透壓 (Osmolarity)</th>
+              <th>張力 (Tonicity)</th>
+            </tr>
+            <tr>
+              <td><strong>決定因素</strong></td>
+              <td>溶液中<strong>所有溶質</strong>分子總濃度</td>
+              <td><strong>無法通過半透膜</strong>之溶質濃度</td>
+            </tr>
+            <tr>
+              <td><strong>生物意義</strong></td>
+              <td>物理性水膠體壓力</td>
+              <td>決定活細胞<strong>形狀與體積變化</strong></td>
+            </tr>
+          </table>
+          <p style="margin-top:3px; font-size:8.5pt;">例：20%葡萄糖對2%蔗糖：若膜只通葡萄糖，葡萄糖側為高滲透壓，但對細胞卻是低張！但對細胞膜而言大部分溶質為大分子，故高滲透壓溶液多為高張溶液。</p>
+        </div>
+      </div>
+
+      <div class="concept-box purple" style="margin-top:4px;">
+        <strong>💡 實戰小試：</strong>若紅血球放入純水中，水分子進出方向為何？（進大於出，水淨流入導致脹破！點擊下一頁查看動植物細胞在等張、高張、低張下的精彩變化）
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 8 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+
+  <!-- PAGE 9 -->
+  <div class="page" id="page-9">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.1 動植物細胞滲透、膨壓與課堂即時練</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.1】動植物細胞在不同張力溶液中的形態變化與膨壓</div>
+
+      <table class="content-table">
+        <thead>
+          <tr>
+            <th style="width:14%;">細胞類別</th>
+            <th style="width:28%;">等張溶液 (Isotonic)<br><span style="font-weight:normal; font-size:8pt;">胞外溶質濃度 = 胞內</span></th>
+            <th style="width:29%;">高張溶液 (Hypertonic)<br><span style="font-weight:normal; font-size:8pt;">胞外溶質濃度 > 胞內</span></th>
+            <th style="width:29%;">低張溶液 (Hypotonic)<br><span style="font-weight:normal; font-size:8pt;">胞外溶質濃度 < 胞內</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="font-weight:bold; text-align:center;">動物細胞<br><span style="font-size:8.5pt; color:#64748b;">(人類紅血球)</span></td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/動物細胞等張溶液.png" alt="紅血球等張" style="max-height:50px; cursor:zoom-in;"><br>
+              <strong>大小形態不變</strong><br>
+              <span style="font-size:8pt; color:#64748b;">(水進出速率相等)</span><br>
+              <span style="font-size:8pt; color:#0369a1;">人: 0.90% 生理鹽水</span>
+            </td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/動物細胞高張溶液.png" alt="紅血球高張" style="max-height:50px; cursor:zoom-in;"><br>
+              <span class="ans-word" onclick="toggleAns(this, event)">萎縮皺縮</span><br>
+              <span style="font-size:8pt; color:#64748b;">(水淨流出胞外)</span><br>
+              <span style="font-size:8pt; color:#0369a1;">濃食鹽水</span>
+            </td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/動物細胞低張溶液.png" alt="紅血球低張" style="max-height:50px; cursor:zoom-in;"><br>
+              <span class="ans-word" onclick="toggleAns(this, event)">膨脹破裂 (溶血)</span><br>
+              <span style="font-size:8pt; color:#64748b;">(無細胞壁保護)</span><br>
+              <span style="font-size:8pt; color:#0369a1;">純水或蒸餾水</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="font-weight:bold; text-align:center;">植物細胞<br><span style="font-size:8.5pt; color:#64748b;">(具堅韌細胞壁)</span></td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/植物細胞等張溶液.png" alt="植物等張" style="max-height:50px; cursor:zoom-in;"><br>
+              <strong>形態正常</strong><br>
+              <span style="font-size:8pt; color:#64748b;">膨壓 = 滲透壓</span>
+            </td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/植物細胞高張溶液.png" alt="植物高張" style="max-height:50px; cursor:zoom-in;"><br>
+              <span class="ans-word" onclick="toggleAns(this, event)">質離 (原生質分離)</span><br>
+              <span style="font-size:8pt; color:#64748b;">細胞膜脫離細胞壁<br>膨壓驟降為 0</span>
+            </td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/植物細胞低張溶液.png" alt="植物低張" style="max-height:50px; cursor:zoom-in;"><br>
+              <span class="ans-word" onclick="toggleAns(this, event)">膨脹但不破裂</span><br>
+              <span style="font-size:8pt; color:#64748b;">壁產生抵抗膨壓<br>草本植物主要支撐</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="subsection-title">二、課堂核心實戰即時練</div>
+
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">C</span> ） 1. 細胞膜各種化學成分的相關敘述，下列何者正確？
+        </div>
+        <div class="qa-options">
+          <div>(A) 蛋白質為膜上含量最多的化學物質　(B) 磷脂可供細胞氧化提供主要能量</div>
+          <div>(C) 醣蛋白上的醣類主要為寡醣　(D) 膽固醇常見於植物細胞膜中</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • (A) 錯誤：膜上分子數量最多的是<strong>磷脂質</strong>。<br>
+          • (B) 錯誤：磷脂質是構成生物膜的結構脂質，供氧化提供主要能量的是三酸甘油酯與葡萄糖。<br>
+          • (C) <strong>正確</strong>：細胞膜外側的醣蛋白與醣脂，其醣鏈通常為 2~10 個單醣組成的<strong>寡醣</strong>，負責身分辨識。<br>
+          • (D) 錯誤：膽固醇<strong>僅存在於動物細胞膜</strong>，植物細胞膜不含膽固醇。故選 (C)。
+        </div>
+      </div>
+
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          2. 已知物質進出細胞方式有：A. 簡單擴散　B. 促進性擴散　C. 主動運輸　D. 胞吞作用　E. 胞吐作用；請回答下列物質運送對應方式：
+        </div>
+        <div style="font-size:9.5pt; line-height:1.6; margin-left:14px; margin-top:2px;">
+          (1) 氧氣自肺泡進入微血管血液中：【 <span class="ans-word" onclick="toggleAns(this, event)">A. 簡單擴散</span> 】<br>
+          (2) 海帶細胞逆濃度吸收海水中的碘離子：【 <span class="ans-word" onclick="toggleAns(this, event)">C. 主動運輸</span> 】<br>
+          (3) 葡萄糖自血液順濃度擴散進入一般細胞：【 <span class="ans-word" onclick="toggleAns(this, event)">B. 促進性擴散</span> 】<br>
+          (4) 流感病毒顆粒侵入宿主呼吸道細胞：【 <span class="ans-word" onclick="toggleAns(this, event)">D. 胞吞作用 (受體媒介)</span> 】<br>
+          (5) 唾腺細胞分泌澱粉酶外排至口腔導管：【 <span class="ans-word" onclick="toggleAns(this, event)">E. 胞吐作用</span> 】
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong>氣體穿透為簡單擴散；逆濃度碘為主動運輸；葡萄糖親水性小分子入細胞需載體蛋白為促進性擴散；病毒為大顆粒經受體媒介胞吞；分泌蛋白質經囊泡胞吐外排。
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 9 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 10 -->
+  <div class="page" id="page-10">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.2 細胞核構造與遺傳代謝調控</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.2】細胞核 (Nucleus)：遺傳與代謝的指揮中樞</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="concept-box info">
+          <strong>👑 細胞核的整體地位：</strong>
+          <p style="font-size:9pt; line-height:1.45; margin-top:2px;">
+            真核細胞內部最大、最顯著的構造。保存了生物體絕大部分的遺傳物質（DNA），為細胞進行 <strong>DNA 複製</strong>與 <strong>RNA 轉錄</strong>的核心場所，嚴格主導細胞的生長、分化與一切生化代謝。
+          </p>
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/細胞核.png" alt="細胞核精美結構圖" style="max-height:115px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 細胞核立體剖面與核孔電顯圖（點擊放大）</div>
+        </div>
+      </div>
+
+      <div class="subsection-title">細胞核的三大主要組成構造與生理功能剖析</div>
+
+      <table class="content-table">
+        <thead>
+          <tr>
+            <th style="width:16%;">結構項目</th>
+            <th style="width:44%;">細微構造與化學組成特徵</th>
+            <th style="width:40%;">重要生理功能與考點提示</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>核膜<br>(Nuclear envelope)</strong></td>
+            <td>
+              • 由<strong>雙層膜（內膜與外膜，共 4 層磷脂質）</strong>構成。<br>
+              • 外層膜常附有核糖體，且延伸與<strong>內質網相連</strong>。<br>
+              • 膜上散佈由蛋白質組成的<strong>核孔複合體 (Nuclear pore)</strong>。
+            </td>
+            <td>
+              • 將核質與細胞質分隔，保護遺傳物質。<br>
+              • 核孔嚴格調控物質進出：允許 RNA、核糖體次單元輸出至細胞質，調控核蛋白（DNA聚合酶、組蛋白）輸入核中。
+            </td>
+          </tr>
+          <tr>
+            <td><strong>核質<br>(Nucleoplasm)</strong></td>
+            <td>
+              • 充滿細胞核內部的半流體膠狀基質。<br>
+              • 含有由 <strong>DNA 與組蛋白</strong>緊密結合構成的<strong>染色質 (Chromatin)</strong>。平時呈細絲鬆散狀，分裂期高度纏繞螺旋為<strong>染色體</strong>。
+            </td>
+            <td>
+              • 細胞核內體積最大區域。<br>
+              • <strong>DNA 複製</strong>與 <strong>轉錄（mRNA、tRNA 合成）</strong>的專屬進行場所。
+            </td>
+          </tr>
+          <tr>
+            <td><strong>核仁<br>(Nucleolus)</strong></td>
+            <td>
+              • 經鹼性染料染色後呈現的<strong>無膜、深色球狀小區</strong>。<br>
+              • 數目不固定（1 至數個，蛋白質合成旺盛的細胞較多較大）。<br>
+              • 由特定染色體片段（核仁組織區）、<strong>rRNA 與蛋白質</strong>聚集而成。
+            </td>
+            <td>
+              • 負責<strong>轉錄核糖體 RNA (rRNA)</strong>。<br>
+              • 將在細胞質合成後經核孔輸入的蛋白質與 rRNA 組裝成<strong>核糖體大、小次單元</strong>（組裝完成後再經核孔輸出至細胞質）。
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="concept-box warn" style="margin-top:4px;">
+        <strong>⚠️ 考試陷阱精析：</strong>核仁本身「<span class="ans-word" onclick="toggleAns(this, event)">不具備任何膜構造</span>」！成熟的核糖體是在<strong>細胞質</strong>中進行蛋白質轉譯時才將大、小次單元完全組裝結合，核仁內部僅負責合成 rRNA 及組裝次單元！
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 10 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 11 -->
+  <div class="page" id="page-11">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.3 細胞質與單層膜胞器 (一) 內質網與高基氏體</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.3】細胞質與膜狀胞器 (一) 內質網與高基氏體</div>
+
+      <div class="concept-box info">
+        <p><strong>🏭 細胞的蛋白質與脂質加工生產線：</strong>細胞質是進行新陳代謝的主要場所，內含胞器與細胞骨架。內質網與高基氏體是細胞內最繁忙的膜狀管道與修飾中心，主導分泌蛋白與膜成分的生成與轉運。</p>
+      </div>
+
+      <div class="subsection-title">1. 內質網 (Endoplasmic reticulum, ER)：單層膜相通的扁囊與管狀網絡</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/內質網.png" alt="粗糙與平滑內質網圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 粗糙內質網 (RER) 與平滑內質網 (SER)</div>
+        </div>
+        <table class="content-table" style="font-size:8.8pt;">
+          <tr>
+            <th>比較項目</th>
+            <th>粗糙內質網 (RER)</th>
+            <th>平滑內質網 (SER)</th>
+          </tr>
+          <tr>
+            <td><strong>表面構造</strong></td>
+            <td>附有大量<strong>核糖體</strong></td>
+            <td><span class="ans-word" onclick="toggleAns(this, event)">不具核糖體</span>，表面光滑</td>
+          </tr>
+          <tr>
+            <td><strong>主要功能</strong></td>
+            <td>多肽鏈進入腔內進行<strong>摺疊修飾</strong>（如添加寡醣鏈），包裹成囊泡送往高基氏體</td>
+            <td>① <strong>脂質合成</strong>（固醇類、磷脂）<br>② <strong>肝臟解毒</strong>與肝醣水解<br>③ <strong>肌漿網儲存 Ca2+</strong></td>
+          </tr>
+          <tr>
+            <td><strong>豐富細胞</strong></td>
+            <td>胰臟外分泌細胞、漿細胞</td>
+            <td>睪丸間質細胞、肝細胞、肌細胞</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="subsection-title" style="margin-top:6px;">2. 高基氏體 (Golgi apparatus)：分泌物流水線之包裝與物流樞紐</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+          <strong>構造特徵與核心職責：</strong>
+          <ul style="margin-left:16px; margin-top:2px;">
+            <li>由一疊多層彼此分離的<strong>扁平膜囊</strong>所組成，周圍圍繞大量運輸囊泡。</li>
+            <li><strong>極性轉運：</strong>順面 (cis) 接收來自內質網的囊泡，反面 (trans) 釋出成熟囊泡。</li>
+            <li><strong>深度化學修飾：</strong>對蛋白質進行糖基化修剪、磷酸化或硫酸化，使轉變為成熟產物。</li>
+            <li><strong>出廠分流三大去向：</strong>
+              <br>• 生成水解酵素囊泡 &rarr; 形成<span class="ans-word" onclick="toggleAns(this, event)">溶體 (Lysosome)</span>。
+              <br>• 分泌囊泡經胞吐運往胞外（如胰島素、抗體）。
+              <br>• 補充成為細胞膜的膜蛋白與膜脂質。</li>
+          </ul>
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/高基氏體.png" alt="高基氏體囊泡修飾分選圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 高基氏體結構與囊泡修飾分選（點擊放大）</div>
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 11 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 12 -->
+  <div class="page" id="page-12">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.3 單層膜胞器 (二) 溶體胞內消化與細胞自噬</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.3】溶體 (Lysosome)：細胞的回收清運與分解中心</div>
+
+      <div class="concept-box info">
+        <p><strong>♻️ 溶體基本特性：</strong>單層膜囊泡，由高基氏體反面出芽形成。內部含有 40 多種<strong>酸性水解酶</strong>（Acid hydrolases，最適 pH ≈ 4.5~5.0），膜上具有 H+ 幫浦將質子泵入維持酸性環境。若溶體破裂，細胞質（pH 7.2）可防止酵素過度失控水解自身細胞。</p>
+      </div>
+
+      <div class="subsection-title">一、溶體的兩大經典生理功能</div>
+
+      <div class="grid-2">
+        <div class="fig-card" style="text-align:left; padding:6px;">
+          <div style="font-weight:bold; color:#0369a1; margin-bottom:2px; text-align:center;">
+            1. 胞內消化 (Heterophagy)
+          </div>
+          <div style="text-align:center;">
+            <img src="../images/biology-11-1-2-handout/溶體的功能.png" alt="溶體的功能胞內消化圖解" style="max-height:85px; width:auto; cursor:zoom-in;">
+          </div>
+          <p style="font-size:8.5pt; line-height:1.4; margin-top:2px;">
+            細胞經胞吞作用吞入養分顆粒或病原體形成食泡後，溶體與其融合形成次級溶體，將多醣、蛋白質等水解為單醣、胺基酸供細胞吸收，殘渣外排。
+          </p>
+        </div>
+
+        <div class="fig-card" style="text-align:left; padding:6px;">
+          <div style="font-weight:bold; color:#0f766e; margin-bottom:2px; text-align:center;">
+            2. 細胞自噬 (Autophagy) 與凋亡
+          </div>
+          <div style="text-align:center;">
+            <img src="../images/biology-11-1-2-handout/細胞自噬作用.png" alt="細胞自噬作用圖解" style="max-height:85px; width:auto; cursor:zoom-in;">
+          </div>
+          <p style="font-size:8.5pt; line-height:1.4; margin-top:2px;">
+            細胞在饑餓或胞器老化時，內質網膜包裹老化粒線體形成<strong>自噬小體</strong>，與溶體融合後分解回收原料；胚胎發育時蝌蚪尾巴萎縮亦為溶體主導之計畫性凋亡。
+          </p>
+        </div>
+      </div>
+
+      <div class="subsection-title" style="margin-top:6px;">二、溶體的形成與高基氏體流水線總整</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/溶體的形成.png" alt="溶體的形成全景圖解" style="max-height:95px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 溶體的水解酶來源與高基氏體出芽（點擊放大）</div>
+        </div>
+        <div class="concept-box purple" style="font-size:8.8pt; line-height:1.45;">
+          <strong>🏆 諾貝爾生醫獎亮點：</strong>
+          <p>日本科學家<strong>大隅良典 (Yoshinori Ohsumi)</strong> 利用酵母菌作為遺傳模式生物，揭開調控細胞自噬關鍵基因機制，獲頒 <strong>2016 年諾貝爾生理醫學獎</strong>！自噬功能失調與帕金森氏症、阿茲海默症及腫瘤發生密切相關。</p>
+          <div style="margin-top:4px; font-weight:bold; color:#b45309;">
+            植物細胞提醒：植物細胞通常不稱溶體，而是由<span class="ans-word" onclick="toggleAns(this, event)">中央大液泡</span>發揮類似水解酵素分解功能。
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 12 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+
+  <!-- PAGE 13 -->
+  <div class="page" id="page-13">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.3 單層膜 (過氧化體/液泡) & 雙層膜 (粒線體)</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.3】膜狀胞器 (三) 過氧化體、液泡與粒線體</div>
+
+      <div class="grid-2">
+        <!-- 過氧化體 -->
+        <div class="fig-card" style="text-align:left; padding:6px;">
+          <div style="font-weight:bold; color:#0369a1; font-size:9.5pt; text-align:center;">
+            過氧化體 (Peroxisome / 微粒體)
+          </div>
+          <div style="text-align:center;">
+            <img src="../images/biology-11-1-2-handout/過氧化體.png" alt="過氧化體電顯圖" style="max-height:75px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:8.5pt; line-height:1.4; margin-left:14px; margin-top:2px;">
+            <li><strong>構造：</strong>單層膜囊泡，內含結晶狀酵素核心。</li>
+            <li><strong>生化反應：</strong>氧化有機物產生具細胞毒性的 H2O2，再藉由<span class="ans-word" onclick="toggleAns(this, event)">過氧化氫酶</span>迅速分解為無害的 H2O 與 O2。</li>
+            <li><strong>生理功能：</strong>肝細胞氧化分解長鏈脂肪酸與乙醇（解毒）；植物種子將脂肪酸轉化為醣類供發芽。</li>
+          </ul>
+        </div>
+
+        <!-- 液泡 -->
+        <div class="fig-card" style="text-align:left; padding:6px;">
+          <div style="font-weight:bold; color:#0f766e; font-size:9.5pt; text-align:center;">
+            液泡 (Vacuole)：單層液泡膜包被
+          </div>
+          <div style="text-align:center;">
+            <img src="../images/biology-11-1-2-handout/液泡.png" alt="植物液泡與草履蟲伸縮泡" style="max-height:75px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:8.5pt; line-height:1.4; margin-left:14px; margin-top:2px;">
+            <li><strong>植物中央大液泡：</strong>成熟細胞佔據 90% 空間，儲存水分、花青素、代謝物，充水維持<span class="ans-word" onclick="toggleAns(this, event)">膨壓</span>支撐植物株。</li>
+            <li><strong>淡水原生生物伸縮泡：</strong>如草履蟲之伸縮泡，以主動運輸方式逆滲透<span class="ans-word" onclick="toggleAns(this, event)">將過多水分排出體外</span>。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subsection-title" style="margin-top:6px;">雙層膜能量工廠：粒線體 (Mitochondria)</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="concept-box" style="font-size:8.8pt; line-height:1.45;">
+          <strong>構造組成與功能特點：</strong>
+          <ul style="margin-left:16px; margin-top:2px;">
+            <li><strong>雙層膜架構：</strong>外膜平整；內膜向內高度摺疊形成<strong>皺褶（Cristae）</strong>，極大增加電子傳遞鏈與 ATP 合成酶的附著表面積。</li>
+            <li><strong>腔室分隔：</strong>內外膜間為膜間腔（質子聚集區）；內膜包裹區域為<strong>基質 (Matrix)</strong>，含有檸檬酸循環酵素。</li>
+            <li><strong>半自主胞器：</strong>基質內含有獨立的<strong>環狀雙股 DNA 與 70S 核糖體</strong>，能自行轉錄轉譯部分蛋白質並獨立行二分裂法增殖（支持內共生學說）。</li>
+            <li><strong>母系遺傳：</strong>受精卵之粒線體 100% 來自卵細胞。</li>
+          </ul>
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/粒線體.png" alt="粒線體立體剖面與電顯圖" style="max-height:115px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 粒線體雙層膜與內膜皺褶結構（點擊放大）</div>
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 13 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 14 -->
+  <div class="page" id="page-14">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.3 雙層膜 (葉綠體) & 細胞骨架 (微管/微絲/中間絲)</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.3】雙層膜葉綠體與無膜細胞骨架系統</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/葉綠體.png" alt="葉綠體構造解剖圖" style="max-height:105px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 葉綠體類囊體基質結構（點擊放大）</div>
+        </div>
+        <div class="concept-box info" style="font-size:8.8pt; line-height:1.45;">
+          <strong>🌱 葉綠體 (Chloroplast) 構造與光合作用：</strong>
+          <ul style="margin-left:16px; margin-top:2px;">
+            <li><strong>膜層構造：</strong>平整之外膜與內膜（皆為雙層磷脂質）。</li>
+            <li><strong>類囊體 (Thylakoid)：</strong>基質內膜狀扁囊，膜上含葉綠素與電子傳遞鏈，為<strong>光反應</strong>場所；多個類囊體堆疊成<strong>葉綠餅 (Granum)</strong>。</li>
+            <li><strong>基質 (Stroma)：</strong>含大量固碳反應酵素（如 Rubisco），為<strong>卡爾文循環</strong>場所。亦具備環狀 DNA 與核糖體，為<strong>半自主胞器</strong>。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="subsection-title" style="margin-top:6px;">細胞骨架 (Cytoskeleton)：無膜蛋白質纖維三劍客</div>
+
+      <table class="content-table" style="font-size:8.5pt;">
+        <thead>
+          <tr>
+            <th style="width:18%;">種類與外觀</th>
+            <th style="width:14%;">直徑與成分</th>
+            <th style="width:42%;">細微構造與生理功能</th>
+            <th style="width:26%;">實物電顯圖示</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>微管<br>(Microtubules)</strong></td>
+            <td><strong>25 nm</strong> (最粗)<br>微管蛋白</td>
+            <td>
+              • 中空管狀結構，具極性。<br>
+              • 構成<strong>中心粒、紡錘絲、鞭毛與纖毛</strong>。<br>
+              • 作為胞內囊泡與胞器移動的「<strong>軌道</strong>」（運動蛋白驅動）。
+            </td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/微管.png" alt="微管圖解" style="max-height:48px; cursor:zoom-in;">
+            </td>
+          </tr>
+          <tr>
+            <td><strong>中間絲<br>(Intermediate)</strong></td>
+            <td><strong>10 nm</strong> (中等)<br>角蛋白等</td>
+            <td>
+              • 結構<strong>最為堅韌穩定</strong>，不易形變解聚。<br>
+              • 維持細胞固有形狀、強化機械抗張力、<strong>固定細胞核位置</strong>。
+            </td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/中間絲.png" alt="中間絲圖解" style="max-height:48px; cursor:zoom-in;">
+            </td>
+          </tr>
+          <tr>
+            <td><strong>微絲<br>(Microfilaments)</strong></td>
+            <td><strong>7 nm</strong> (最細)<br>肌動蛋白</td>
+            <td>
+              • 兩股肌動蛋白螺旋鏈。<br>
+              • 主導<strong>肌肉收縮</strong>、變形蟲運動（偽足伸長）、<strong>植物細胞質流動</strong>及動物分裂溝收縮環。
+            </td>
+            <td style="text-align:center;">
+              <img src="../images/biology-11-1-2-handout/微絲.png" alt="微絲圖解" style="max-height:48px; cursor:zoom-in;">
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 14 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 15 -->
+  <div class="page" id="page-15">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.3 不具膜構造：中心體 (中心粒) 與核糖體</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.3】不具膜構造 (蛋白質複合體)：中心體與核糖體</div>
+
+      <div class="grid-2">
+        <!-- 中心體 -->
+        <div class="fig-card" style="text-align:left; padding:8px;">
+          <div style="font-weight:bold; color:#0369a1; font-size:10pt; text-align:center; margin-bottom:4px;">
+            1. 中心體 (Centrosome) 與中心粒
+          </div>
+          <div style="text-align:center; margin-bottom:4px;">
+            <img src="../images/biology-11-1-2-handout/中心體.png" alt="中心體構造圖解" style="max-height:95px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+            <li><strong>組成結構：</strong>由<strong>兩個相互垂直的中心粒</strong>及周圍濃稠的微管組織蛋白質基質構成。</li>
+            <li><strong>中心粒超微結構：</strong>由 <strong>9 組三聯體微管（9+0 排列）</strong>呈圓筒狀圍成。</li>
+            <li><strong>生物分佈：</strong><span class="ans-word" onclick="toggleAns(this, event)">動物細胞及低等植物</span>（苔蘚、蕨類）所特有；高等種子植物缺乏中心體但仍具微管組織中心能形成紡錘絲！</li>
+            <li><strong>主要功能：</strong>細胞分裂期中心粒複製並移至兩極組裝紡錘絲；形成纖毛與鞭毛的<strong>基體 (Basal body)</strong>。</li>
+          </ul>
+        </div>
+
+        <!-- 核糖體 -->
+        <div class="fig-card" style="text-align:left; padding:8px;">
+          <div style="font-weight:bold; color:#0f766e; font-size:10pt; text-align:center; margin-bottom:4px;">
+            2. 核糖體 (Ribosome)：蛋白質合成車間
+          </div>
+          <div style="text-align:center; margin-bottom:4px;">
+            <img src="../images/biology-11-1-2-handout/核糖體.png" alt="核糖體大小次單元" style="max-height:95px; width:auto; cursor:zoom-in;">
+          </div>
+          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+            <li><strong>化學成分：</strong>由 <span class="ans-word" onclick="toggleAns(this, event)">rRNA 與蛋白質</span> 組裝而成，不具膜構造。</li>
+            <li><strong>次單元結構：</strong>由一個<strong>大次單元</strong>與一個<strong>小次單元</strong>組合而成（在細胞質轉譯 mRNA 時才結合）。</li>
+            <li><strong>兩大分佈類型比較：</strong>
+              <br>• <strong>附著型核糖體：</strong>附著於粗糙內質網，合成<strong>分泌蛋白、膜蛋白、溶體水解酶</strong>。
+              <br>• <strong>游離型核糖體：</strong>游離於細胞質基質中，合成<strong>細胞質本體自用蛋白質</strong>（如糖解酵素、微管蛋白）。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="concept-box purple" style="margin-top:6px;">
+        <strong>🧠 考點大統整：無膜構造辨識清單！</strong><br>
+        凡由單純蛋白質或核酸聚合物組裝而成者均「無膜包覆」，包含：<strong>核仁、核糖體、中心體（中心粒）、細胞骨架（微管、微絲、中間絲）、染色體</strong>。選擇題中若出現「單層膜或雙層膜」選項，請果斷排除！
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 15 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 16 -->
+  <div class="page" id="page-16">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.3 內膜系統生產線運輸網絡 & 基礎實戰</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.3】內膜系統 (Endomembrane system) 動態運輸網絡</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/內膜系統.png" alt="內膜系統動態圖解" style="max-height:120px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 內膜系統流水線與囊泡穿梭網絡（點擊放大）</div>
+        </div>
+        <div class="concept-box info" style="font-size:8.8pt; line-height:1.45;">
+          <strong>🏭 內膜系統的定義與運輸路徑：</strong>
+          <p>真核細胞內部結構與功能密切協同、彼此藉由<strong>囊泡轉運或膜延續</strong>緊密連結的膜系統，如同流水線生產工廠：</p>
+          <div style="background:#fff; padding:4px 8px; border-radius:4px; margin:4px 0; font-weight:bold; color:#0369a1; text-align:center;">
+            核膜外膜 &rarr; 粗糙/平滑內質網 &rarr; 運輸囊泡 &rarr; 高基氏體 &rarr; 分泌囊泡 / 溶體 / 液泡 &rarr; 細胞膜
+          </div>
+          <p style="color:#b91c1c; font-weight:bold;">
+            ⚠️ 絕對排除名單：粒線體、葉綠體（起源於內共生學說）與過氧化體，在演化上獨立，不屬於內膜系統！
+          </p>
+        </div>
+      </div>
+
+      <div class="subsection-title" style="margin-top:6px;">課堂實戰演練：細胞核與內膜系統重點題</div>
+
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">B</span> ） 1. 關於細胞核構造與功能的敘述，下列何者正確？
+        </div>
+        <div class="qa-options">
+          <div>(A) 核膜共具有二層磷脂分子　(B) 核孔為蛋白質成分組成的複合體通道</div>
+          <div>(C) 細胞中所有的 DNA 皆主要位於核仁中　(D) 核質具有大量成熟的核糖體次單元</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • (A) 錯誤：核膜為<strong>雙層膜</strong>，每層膜均由雙層磷脂構成，故共具備 <strong>4 層磷脂分子</strong>。<br>
+          • (B) <strong>正確</strong>：核孔由數十種蛋白質組裝成大型核孔複合體 (NPC)，調控大分子出入。<br>
+          • (C) 錯誤：細胞核的 DNA 主要位於<strong>核質中的染色質</strong>上，粒線體與葉綠體亦含 DNA，核仁不含大部分 DNA。<br>
+          • (D) 錯誤：核仁負責組裝核糖體次單元，成熟核糖體在細胞質中形成。故選 (B)。
+        </div>
+      </div>
+
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">A,C,D</span> ） 2. 下列哪些構造為真核細胞內膜系統的構造之一？（多選）
+        </div>
+        <div class="qa-options">
+          <div>(A) 核膜　(B) 核糖體　(C) 內質網　(D) 細胞膜　(E) 葉綠體</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          內膜系統包括：核膜、內質網、高基氏體、溶體、液泡、囊泡及細胞膜。(B) 核糖體為無膜構造；(E) 葉綠體為半自主雙層膜胞器，不屬內膜系統。故正解為 (A)(C)(D)。
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 16 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+
+  <!-- PAGE 17 -->
+  <div class="page" id="page-17">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.4 植物細胞壁的形成與原生質絲</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.4】細胞壁 (Cell wall) 與原生質絲 (Plasmodesmata)</div>
+
+      <div class="grid-2" style="align-items:center;">
+        <div class="concept-box info" style="font-size:8.8pt; line-height:1.45;">
+          <strong>🧱 細胞壁成分與全透性本質：</strong>
+          <ul style="margin-left:16px; margin-top:2px;">
+            <li><strong>各大類生物細胞壁化學成分比較：</strong>
+              <br>• 細菌（原核）：<span class="ans-word" onclick="toggleAns(this, event)">肽聚糖 (Peptidoglycan)</span>
+              <br>• 真菌（真核）：<span class="ans-word" onclick="toggleAns(this, event)">幾丁質 (Chitin)</span>
+              <br>• 植物（真核）：<span class="ans-word" onclick="toggleAns(this, event)">纖維素 (Cellulose)</span>
+            </li>
+            <li><strong>理化特性：</strong>具剛性保護、抗吸水脹破；為<strong>全通透性（孔洞大）</strong>，半透膜功能由細胞膜執行。</li>
+          </ul>
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/植物細胞壁.png" alt="植物細胞壁與原生質絲超微結構" style="max-height:110px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 圖 1-9 植物細胞壁層級與原生質絲（點擊放大）</div>
+        </div>
+      </div>
+
+      <div class="subsection-title">初生壁、次生壁與中膠層之深度比較</div>
+
+      <table class="content-table" style="font-size:8.5pt;">
+        <thead>
+          <tr>
+            <th style="width:16%;">比較項目</th>
+            <th style="width:28%;">中膠層 (Middle lamella)</th>
+            <th style="width:28%;">初生細胞壁 (Primary)</th>
+            <th style="width:28%;">次生細胞壁 (Secondary)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>形成時機</strong></td>
+            <td>細胞分裂末期<strong>細胞板</strong>成熟轉化</td>
+            <td>細胞生長分化初期</td>
+            <td>細胞停止生長<strong>成熟後</strong></td>
+          </tr>
+          <tr>
+            <td><strong>相對位置</strong></td>
+            <td>相鄰兩細胞之間<strong>最外層</strong></td>
+            <td>位於中膠層內側</td>
+            <td>位於初生壁<strong>最內側</strong>（緊貼細胞膜）</td>
+          </tr>
+          <tr>
+            <td><strong>化學成分</strong></td>
+            <td>果膠質（Pectin，具黏性膠水）</td>
+            <td>纖維素＋果膠＋伸展蛋白</td>
+            <td>纖維素＋<strong>木質素 (Lignin)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>物理特性</strong></td>
+            <td>將相鄰細胞牢固膠結黏合</td>
+            <td>較薄、<strong>具彈性</strong>可隨生長延伸</td>
+            <td><strong>厚而堅硬</strong>（導管、石細胞特有）</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="subsection-title" style="margin-top:4px;">課堂實戰演練：細胞壁核心觀念檢驗</div>
+
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">C</span> ） 1. 關於植物細胞壁構造的敘述，下列何者正確？
+        </div>
+        <div class="qa-options">
+          <div>(A) 中膠層位於初生細胞壁內側　(B) 植物所有細胞皆具有厚重之次生細胞壁</div>
+          <div>(C) 初生細胞壁的厚度較次生細胞壁薄　(D) 原生質絲僅貫穿細胞壁，不貫穿細胞膜</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong>中膠層位於兩細胞最外側交界處；草本薄壁細胞僅具初生壁；原生質絲貫穿細胞膜、細胞壁與中膠層；初生壁較薄具彈性。故選 (C)。
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 17 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 18 -->
+  <div class="page" id="page-18">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">1-2.5 細胞構造與功能的整合及三大細胞全景比較</div>
+      </div>
+
+      <div class="section-title">【主題 1-2.5】細胞構造與功能的精密協同整合</div>
+
+      <div class="concept-box info" style="font-size:9pt; line-height:1.45;">
+        <strong>🛡️ 巨噬細胞吞噬與分解細菌的五大構造協同流程（經典整合範例）：</strong>
+        <ol style="margin-left:18px; margin-top:2px;">
+          <li><strong>細胞膜辨識：</strong>細胞膜上的<span class="ans-word" onclick="toggleAns(this, event)">辨識蛋白 (受體)</span> 專一性結合細菌表面異物抗原。</li>
+          <li><strong>偽足伸展包夾：</strong>細胞骨架中的<span class="ans-word" onclick="toggleAns(this, event)">微絲 (肌動蛋白)</span> 向外組裝伸長，驅動細胞膜形成偽足包裹細菌，形成吞噬體。</li>
+          <li><strong>溶體結合消化：</strong>吞噬體與細胞內的<span class="ans-word" onclick="toggleAns(this, event)">溶體</span>融合，釋出多種水解酵素將細菌分解。</li>
+          <li><strong>酵素生產運輸：</strong>溶體內的水解酵素由內質網上的<strong>核糖體</strong>轉譯，經內膜系統（內質網 &rarr; 囊泡 &rarr; 高基氏體）修飾包裹。</li>
+          <li><strong>能量動力支援：</strong>上述所有微絲組裝、膜融合與囊泡轉運所需的能量，全由<span class="ans-word" onclick="toggleAns(this, event)">粒線體</span>進行有氧呼吸產生之 ATP 提供！</li>
+        </ol>
+      </div>
+
+      <div class="subsection-title" style="margin-top:6px;">原核生物、真核植物與真核動物細胞全景大對決</div>
+
+      <table class="content-table" style="font-size:8.8pt;">
+        <thead>
+          <tr>
+            <th style="width:16%;">比較構造</th>
+            <th style="width:26%;">原核細胞 (細菌)</th>
+            <th style="width:29%;">真核植物細胞 (高級)</th>
+            <th style="width:29%;">真核動物細胞</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>細胞核 (核膜)</strong></td>
+            <td><span style="color:#dc2626; font-weight:bold;">✕</span> (僅擬核區)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (具核膜、核質、核仁)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (具核膜、核質、核仁)</td>
+          </tr>
+          <tr>
+            <td><strong>膜狀胞器</strong></td>
+            <td><span style="color:#dc2626; font-weight:bold;">✕</span> (無內質網、高基氏體)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (具雙層膜與單層膜胞器)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (具雙層膜與單層膜胞器)</td>
+          </tr>
+          <tr>
+            <td><strong>核糖體</strong></td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (70S 型，游離基質)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (80S 型，附著/游離)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (80S 型，附著/游離)</td>
+          </tr>
+          <tr>
+            <td><strong>中心體 (中心粒)</strong></td>
+            <td><span style="color:#dc2626; font-weight:bold;">✕</span></td>
+            <td><span style="color:#dc2626; font-weight:bold;">✕</span> (種子植物缺)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (一般動物細胞特有)</td>
+          </tr>
+          <tr>
+            <td><strong>細胞壁</strong></td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (肽聚糖為主)</td>
+            <td><span style="color:#16a34a; font-weight:bold;">○</span> (纖維素為主)</td>
+            <td><span style="color:#dc2626; font-weight:bold;">✕</span> (完全不具細胞壁)</td>
+          </tr>
+          <tr>
+            <td><strong>特徵胞器</strong></td>
+            <td>無粒線體、葉綠體</td>
+            <td><span class="ans-word" onclick="toggleAns(this, event)">葉綠體、中央大液泡</span></td>
+            <td><span class="ans-word" onclick="toggleAns(this, event)">溶體、中心體</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 18 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 19 -->
+  <div class="page" id="page-19">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">課堂實戰演練 (一) 核心單選題 1～5 題專頁</div>
+      </div>
+
+      <div class="section-title">【課後演練 (一)】單選題（每題點擊展開深層詳解）</div>
+
+      <!-- Q1 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">C</span> ） 1. 下列何種物質其進入細胞的過程會達到「飽和現象」？
+        </div>
+        <div class="qa-options">
+          <div>(A) 氧氣進入骨骼肌細胞　(B) 脂肪酸進入脂肪細胞</div>
+          <div>(C) 葡萄糖進入一般組織細胞　(D) 酒精進入肝細胞</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • 物質跨膜運輸中，凡是需要依賴<strong>運輸蛋白（載體蛋白或通道蛋白）</strong>協助的方式（如促進性擴散、主動運輸），當膜兩側濃度差增加時，運輸速率會受到膜上蛋白質數量與結合位點轉運頻率的限制，產生<strong>「載體飽和現象」</strong>。<br>
+          • (A) 氧氣、(B) 脂肪酸、(D) 酒精（乙醇）皆為非極性或脂溶性小分子，係以<strong>簡單擴散</strong>方式直接穿透脂雙層，速率與濃度差呈線性正比，不具飽和現象；(C) 葡萄糖為水溶性單醣，須經由<strong>載體蛋白行促進性擴散</strong>進入細胞，會達到飽和現象。故選 (C)。
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">A</span> ） 2. 關於動、植物體從外界或周圍環境吸收物質之方式，下列何者錯誤？【91 指考】
+        </div>
+        <div class="qa-options">
+          <div>(A) O2－促進（便利）性擴散　(B) CO2－簡易擴散</div>
+          <div>(C) 白血球－吞噬作用　(D) 小腸絨毛－胞飲作用</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • (A) <strong>錯誤</strong>：O2 與 CO2 皆為非極性氣態小分子，穿透肺泡與細胞膜均為<strong>簡單擴散（簡易擴散）</strong>，不需要通道蛋白或載體蛋白協助，絕非促進性擴散。<br>
+          • (C) 正確：白血球伸出偽足包裹外來細菌，屬於典型的固態顆粒吞噬作用。<br>
+          • (D) 正確：小腸微血管內皮細胞能以膜凹陷之胞飲作用攝入胞外微滴養分。故選 (A)。
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">A</span> ） 3. 細胞內的何種構造具有大量的核糖核酸 (RNA)？【92 指考】
+        </div>
+        <div class="qa-options">
+          <div>(A) 核仁　(B) 高基氏體　(C) 食泡　(D) 過氧化體</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • <strong>核仁 (Nucleolus)</strong> 是細胞核內專門轉錄<strong>核糖體 RNA (rRNA)</strong> 以及將 rRNA 與蛋白質組裝成核糖體次單元的集散地，富含極高濃度的 RNA 分子。<br>
+          • 高基氏體、食泡、過氧化體皆為膜狀胞器，主要成分為磷脂與蛋白質，不含核糖核酸。故選 (A)。
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">D</span> ） 4. 下列有關於植物細胞壁的敘述，何者正確？
+        </div>
+        <div class="qa-options">
+          <div>(A) 各種生物細胞的細胞壁成分皆為纖維素　(B) 通常初生細胞壁較次生細胞壁厚</div>
+          <div>(C) 植物細胞壁具有選擇性通透（半透膜）　(D) 並非所有植物細胞皆具有次生細胞壁</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • (A) 錯誤：細菌壁為肽聚糖，真菌壁為幾丁質。<br>
+          • (B) 錯誤：初生壁較薄具彈性，次生壁沉積木質素較厚重堅硬。<br>
+          • (C) 錯誤：細胞壁為<strong>全通透性</strong>；細胞膜才具有選擇性通透。<br>
+          • (D) <strong>正確</strong>：植物幼嫩組織（如葉肉薄壁細胞）僅具有初生細胞壁，只有特化支持或輸導的死細胞（如導管、石細胞、木質纖維）成熟後才會形成次生壁。故選 (D)。
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">C</span> ） 5. 有關於細胞骨架的敘述，下列何者正確？
+        </div>
+        <div class="qa-options">
+          <div>(A) 主要由大量碳酸鈣與鈣質成分所構成　(B) 中間絲主要負責構成中心粒與紡錘絲</div>
+          <div>(C) 微管是構成細胞纖毛和鞭毛的主要骨架成分　(D) 肌動蛋白微絲與細胞分裂無關</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • (A) 錯誤：細胞骨架 100% 由<strong>蛋白質纖維</strong>構成，不含鈣質礦物。<br>
+          • (B) 錯誤：構成中心粒與紡錘絲的是<strong>微管</strong>（管徑 25 nm）。<br>
+          • (C) <strong>正確</strong>：真核生物的鞭毛與纖毛內部軸絲呈現經典的「9+2」微管排列構造。<br>
+          • (D) 錯誤：動物細胞分裂末期的細胞質分裂（收縮環形成）完全由<strong>肌動蛋白微絲</strong>之滑行收縮驅動。故選 (C)。
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 19 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 20 -->
+  <div class="page" id="page-20">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">課堂實戰演練 (二) 核心多選題 1～4 題專頁</div>
+      </div>
+
+      <div class="section-title">【課後演練 (二)】多選題（每題點擊展開深層詳解）</div>
+
+      <!-- M1 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">A,C,E</span> ） 1. 下列哪些物質跨膜運輸方式「不需要消耗」ATP 能量？【92 指考】
+        </div>
+        <div class="qa-options">
+          <div>(A) 滲透作用　(B) Na+-K+ 幫浦運送　(C) 簡單擴散　(D) 主動運輸　(E) 便利（促進）性擴散</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • 跨膜運輸分為被動運輸（不消耗 ATP，順濃度）與主動運輸（消耗 ATP，逆濃度）。<br>
+          • (A) 滲透作用屬於水分子擴散，不耗能。<br>
+          • (B) Na+-K+ 幫浦為主動運輸，每循環消耗 1 分子 ATP。<br>
+          • (C) 簡單擴散為被動物理擴散，不耗能。<br>
+          • (D) 主動運輸必然消耗能量。<br>
+          • (E) 便利性擴散（促進性擴散）順濃度梯度，不消耗 ATP。故正解為 (A)(C)(E)。
+        </div>
+      </div>
+
+      <!-- M2 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">C,D,E</span> ） 2. 關於物質進出細胞的方式，下列哪些配對或敘述正確？
+        </div>
+        <div class="qa-options">
+          <div>(A) 主動運輸所需之運輸蛋白又稱為通道蛋白</div>
+          <div>(B) 植物主要藉由主動運輸方式自土壤大量吸收水分</div>
+          <div>(C) 植物細胞壁的形成和高基氏體囊泡之胞吐作用密切相關</div>
+          <div>(D) 鈉鉀幫浦的運輸蛋白本身亦具備水解 ATP 之酵素活性</div>
+          <div>(E) 部分流感病毒藉由宿主細胞之受體媒介胞吞作用入侵細胞</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • (A) 錯誤：主動運輸使用的是<strong>幫浦蛋白（載體蛋白）</strong>；通道蛋白僅用於促進性擴散。<br>
+          • (B) 錯誤：植物吸收水分純為<strong>被動之滲透作用</strong>，非主動運輸。<br>
+          • (C) <strong>正確</strong>：高基氏體分泌囊泡包裹果膠與多醣前驅物，經胞吐作用運送至膜外沉積。<br>
+          • (D) <strong>正確</strong>：鈉鉀幫浦亦稱 Na+/K+-ATPase，結合 Na+ 後能催化 ATP 水解。<br>
+          • (E) <strong>正確</strong>：病毒棘蛋白結合宿主受體後誘導膜內陷形成囊泡侵入。故選 (C)(D)(E)。
+        </div>
+      </div>
+
+      <!-- M3 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">A,B,C,E</span> ） 3. 當胰臟細胞正在大量合成並外泌胰島素時，其細胞內哪些構造會明顯比平時發達？【92 指考】
+        </div>
+        <div class="qa-options">
+          <div>(A) 核糖體　(B) 高基氏體　(C) 粒線體　(D) 平滑內質網　(E) 粗糙內質網</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • 胰島素為外分泌之蛋白質激素。其合成流水線為：附著於<strong>粗糙內質網 (E)</strong> 上的<strong>核糖體 (A)</strong> 進行轉譯 &rarr; 粗糙內質網摺疊糖基化 &rarr; 囊泡轉運至<strong>高基氏體 (B)</strong> 加工濃縮包裝 &rarr; 囊泡胞吐外泌。全程各步轉運與合成皆需要<strong>粒線體 (C)</strong> 供應充足的 ATP！<br>
+          • (D) 平滑內質網主要負責脂質合成與解毒，不直接參與分泌蛋白合成。故正解為 (A)(B)(C)(E)。
+        </div>
+      </div>
+
+      <!-- M4 -->
+      <div class="qa-item" onclick="toggleItemAnswers(this, event)">
+        <div class="qa-qstem">
+          （ <span class="qa-bracket" onclick="toggleBracket(this, event)">A,C,D</span> ） 4. 下列哪些構造與「維持植物細胞固有形狀」具有直接或間接關聯？【95 指考】
+        </div>
+        <div class="qa-options">
+          <div>(A) 液泡　(B) 細胞膜　(C) 細胞壁　(D) 細胞骨架　(E) 紡錘體</div>
+        </div>
+        <div class="calc-solution">
+          <strong>【精準解析】：</strong><br>
+          • (A) <strong>正確</strong>：植物中央大液泡充水產生<strong>膨壓</strong>，向外緊頂細胞壁，維持草本植物直立形狀。<br>
+          • (B) 錯誤：細胞膜柔軟具流動性，無法主導植物細胞剛性形態。<br>
+          • (C) <strong>正確</strong>：細胞壁為植物細胞最主要的剛性支撐外骨架。<br>
+          • (D) <strong>正確</strong>：細胞內部的微管與微絲網絡（細胞骨架）維持內部機械張力與固定胞器。<br>
+          • (E) 錯誤：紡錘體僅在細胞分裂期短暫組裝牽引染色體，平時不存在。故選 (A)(C)(D)。
+        </div>
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 20 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+  <!-- PAGE 21 -->
+  <div class="page" id="page-21">
+    <canvas class="drawing-canvas"></canvas>
+    <div class="page-content">
+      <div class="page-header">
+        <div class="title-main">選修生物(一) 1-2 細胞的構造與功能</div>
+        <div class="subtitle">課堂實戰演練 (三) 非選題：真核細胞構造大剖析專頁</div>
+      </div>
+
+      <div class="section-title">【非選題：真核細胞構造立體解剖與功能大判讀】</div>
+
+      <div class="grid-2" style="align-items:center; margin-bottom:4px;">
+        <div class="concept-box" style="font-size:9.2pt; line-height:1.5;">
+          <strong>題組背景說明：</strong><br>
+          右圖為典型的真核植物細胞內部各種超微構造示意圖，各部位分別以代號 <strong>甲 ～ 庚</strong> 標註：<br>
+          • <strong>甲：</strong>細胞核（含核膜與核仁）<br>
+          • <strong>乙：</strong>粗糙內質網（表面附有核糖體）<br>
+          • <strong>丙：</strong>高基氏體<br>
+          • <strong>丁：</strong>粒線體<br>
+          • <strong>戊：</strong>葉綠體<br>
+          • <strong>己：</strong>細胞膜<br>
+          • <strong>庚：</strong>細胞壁
+        </div>
+        <div class="fig-card">
+          <img src="../images/biology-11-1-2-handout/細胞構造試題.png" alt="細胞超微構造示意圖" style="max-height:130px; width:auto; cursor:zoom-in;">
+          <div class="fig-caption">▲ 真核細胞構造解剖示意圖（點擊放大）</div>
+        </div>
+      </div>
+
+      <div class="qa-item" onclick="toggleSolution(this, event)">
+        <div class="qa-qstem" style="font-size:10pt; line-height:1.75;">
+          <div><strong>1. 請問此圖中標示的構造中，哪些「具有膜構造」（包括單層膜或雙層膜）？</strong></div>
+          <div style="color:#64748b; font-size:9pt; margin-left:14px;">（點擊下方空白手寫框即可顯示標準代號與膜層解析）</div>
+          <div><strong>2. 請寫出圖中哪個構造負責分泌多醣成分以協助合成細胞壁？</strong></div>
+          <div><strong>3. 請問圖中哪些構造負責協同合成細胞內的蛋白質並進行運輸和修飾？</strong></div>
+          <div><strong>4. 哪些構造內部明確含有遺傳物質去氧核糖核酸 (DNA)？</strong></div>
+          <div><strong>5. 在該細胞的哪些部位可發現核糖體次單元或成熟具活性的核糖體？</strong></div>
+        </div>
+
+        <div class="ans-box-handwrite">
+          <div class="ans-text-reveal">
+            <strong>【標準解答與深度觀念解析】：</strong><br>
+            • <strong>第 1 題：</strong><span class="highlight-term">甲、乙、丙、丁、戊、己</span><br>
+            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（雙層膜：甲-細胞核、丁-粒線體、戊-葉綠體；單層膜：乙-內質網、丙-高基氏體、己-細胞膜。核糖體無膜，庚-細胞壁為細胞外產物非膜構造）</span><br><br>
+            • <strong>第 2 題：</strong><span class="highlight-term">丙（高基氏體）及 己（細胞膜上的纖維素合成酶複合體）</span><br>
+            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（高基氏體分泌囊泡運送果膠與多醣前驅物；細胞膜表面合成酶複合體合成纖維素微纖維）</span><br><br>
+            • <strong>第 3 題：</strong><span class="highlight-term">核糖體、乙（粗糙內質網）、丙（高基氏體）</span><br>
+            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（核糖體轉譯多肽鏈 &rarr; 粗糙內質網摺疊修飾並囊泡運送 &rarr; 高基氏體成熟修飾、分類與打包發送）</span><br><br>
+            • <strong>第 4 題：</strong><span class="highlight-term">甲（細胞核）、丁（粒線體）、戊（葉綠體）</span><br>
+            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（細胞核含染色質 DNA；粒線體基質與葉綠體基質均含有獨立之環狀雙股 DNA）</span><br><br>
+            • <strong>第 5 題：</strong><span class="highlight-term">細胞質基質、乙（粗糙內質網表面）、甲（細胞核核仁部位）、丁（粒線體基質）、戊（葉綠體基質）</span><br>
+            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（核仁負責合成次單元；內質網與細胞質為轉譯主要位置；半自主胞器基質內亦含 70S 核糖體）</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="concept-box info" style="margin-top:6px;">
+        <strong>🎓 本單元核心素養滿分口訣：</strong><br>
+        「磷脂雙層流體鑲，通道載體幫浦忙；水走水孔擴散快，高張萎縮低張脹；核膜雙層核仁質，內質高基溶體暢；粒線葉綠半自主，微管微絲中間網！」點擊上方工具列「👁️ 答案全顯」可一鍵揭曉全書正解。
+      </div>
+    </div>
+    <div class="page-footer">
+      <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
+      <span>第 21 頁 / 全 21 頁</span>
+    </div>
+  </div>
+
+
+  <!-- TOP TOOLBAR -->
+  <div class="classroom-toolbar">
+    <a href="../index.html" class="tb-btn" title="回目錄">🏠 目錄</a>
+    <button class="tb-btn" id="toggleAllAnsBtn" onclick="toggleAllAnswers()">
+      <span id="ansIcon">👁️</span> 答案全顯
+    </button>
+    <button class="tb-btn" id="penBtn" onclick="togglePenMode()">
+      ✏️ 畫筆
+    </button>
+    <button class="tb-btn" onclick="clearCurrentCanvas()">
+      🧹 清除
+    </button>
+    <button class="tb-btn" onclick="window.print()">
+      🖨️ 列印
+    </button>
+    <button class="tb-btn" onclick="toggleTocMenu(event)">
+      📑 跳頁
+    </button>
+  </div>
+
+  <!-- PEN PALETTE -->
+  <div class="pen-palette" id="penOptions">
+    <div class="pen-color-dot active" style="background:#facc15;" onclick="setPenColor('rgba(250, 204, 21, 0.45)', this)" title="螢光黃"></div>
+    <div class="pen-color-dot" style="background:#f87171;" onclick="setPenColor('rgba(248, 113, 113, 0.45)', this)" title="螢光紅"></div>
+    <div class="pen-color-dot" style="background:#60a5fa;" onclick="setPenColor('rgba(96, 165, 250, 0.45)', this)" title="螢光藍"></div>
+    <div class="pen-color-dot" style="background:#4ade80;" onclick="setPenColor('rgba(74, 222, 128, 0.45)', this)" title="螢光綠"></div>
+  </div>
+
+  <!-- TOC JUMP MENU -->
+  <div class="toc-menu" id="tocMenu">
+    <a href="javascript:void(0)" onclick="jumpTo('page-1')">P.1 1-2.1 細胞膜特性與研究史(一)</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-2')">P.2 1-2.1 流體鑲嵌模型探索史(二)</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-3')">P.3 1-2.1 磷脂雙層與運輸/受體蛋白</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-4')">P.4 1-2.1 酵素/辨識蛋白、醣類與膽固醇</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-5')">P.5 1-2.1 物質進出：簡單與促進擴散</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-6')">P.6 1-2.1 載體蛋白 vs 耗能主動運輸</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-7')">P.7 1-2.1 大分子進出：胞吞與胞吐作用</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-8')">P.8 1-2.1 滲透作用、水孔蛋白與滲透壓</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-9')">P.9 1-2.1 動植物細胞滲透膨壓與即時練</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-10')">P.10 1-2.2 細胞核、核膜、核孔與核仁</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-11')">P.11 1-2.3 內質網(RER/SER)與高基氏體</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-12')">P.12 1-2.3 溶體胞內消化與細胞自噬諾獎</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-13')">P.13 1-2.3 過氧化體、液泡與粒線體</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-14')">P.14 1-2.3 葉綠體與細胞骨架(微管微絲)</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-15')">P.15 1-2.3 無膜構造：中心體與核糖體</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-16')">P.16 1-2.3 內膜系統生產線 & 實戰題</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-17')">P.17 1-2.4 植物細胞壁層級與原生質絲</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-18')">P.18 1-2.5 巨噬細胞吞噬協同與三大細胞</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-19')">P.19 課後演練：單選題 1～5 題</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-20')">P.20 課後演練：多選題 1～4 題</a>
+    <a href="javascript:void(0)" onclick="jumpTo('page-21')">P.21 課後演練：非選細胞構造題組專頁</a>
+  </div>
+
+  <!-- MODAL FOR FULLSCREEN IMAGE ZOOM -->
+  <div class="img-modal" id="imgModal" onclick="closeImageModal()">
+    <button class="img-modal-close" onclick="closeImageModal()">&times;</button>
+    <img id="imgModalSrc" src="" alt="">
+    <div class="img-modal-caption" id="imgModalCaption"></div>
+  </div>
+
+  <script>
+    let allRevealed = false;
+    let penMode = false;
+    let penColor = 'rgba(250, 204, 21, 0.45)';
+    let penSize = 3;
+
+    // 填空答案開關
+    function toggleAns(el, e) {
+      if (e) e.stopPropagation();
+      el.classList.toggle('revealed');
+    }
+
+    // 選擇題括號解答開關
+    function toggleBracket(el, e) {
+      if (e) e.stopPropagation();
+      el.classList.toggle('revealed');
+    }
+
+    // 詳解或手寫作答框開關
+    function toggleSolution(el, e) {
+      if (e) e.stopPropagation();
+      const sol = el.querySelector('.calc-solution');
+      const ansBox = el.querySelector('.ans-box-handwrite');
+      if (sol) sol.classList.toggle('revealed');
+      if (ansBox) ansBox.classList.toggle('revealed');
+      if (!sol && !ansBox) el.classList.toggle('revealed');
+    }
+
+    // 點擊整題開關該題所有答案與詳解
+    function toggleItemAnswers(item, e) {
+      if (e.target.closest('.ans-word') || e.target.closest('.qa-bracket') || e.target.closest('table') || e.target.closest('img')) {
+        return;
+      }
+      const bracket = item.querySelector('.qa-bracket');
+      const sol = item.querySelector('.calc-solution');
+      const ansBox = item.querySelector('.ans-box-handwrite');
+      const blanks = item.querySelectorAll('.ans-word');
+
+      const isRev = bracket ? bracket.classList.contains('revealed') : (sol ? sol.classList.contains('revealed') : (ansBox ? ansBox.classList.contains('revealed') : false));
+      if (bracket) bracket.classList.toggle('revealed', !isRev);
+      if (sol) sol.classList.toggle('revealed', !isRev);
+      if (ansBox) ansBox.classList.toggle('revealed', !isRev);
+      blanks.forEach(b => b.classList.toggle('revealed', !isRev));
+    }
+
+    // 全卷開關答案
+    function toggleAllAnswers() {
+      allRevealed = !allRevealed;
+      document.body.classList.toggle('show-all-answers', allRevealed);
+      const btn = document.getElementById('toggleAllAnsBtn');
+      const icon = document.getElementById('ansIcon');
+      if (btn) btn.classList.toggle('revealed', allRevealed);
+      if (icon) icon.innerText = allRevealed ? '🙈' : '👁️';
+    }
+
+    // 跳頁選單
+    function toggleTocMenu(e) {
+      if (e) e.stopPropagation();
+      const m = document.getElementById('tocMenu');
+      if (m) m.classList.toggle('show');
+    }
+
+    function jumpTo(pageId) {
+      const el = document.getElementById(pageId);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+      const m = document.getElementById('tocMenu');
+      if (m) m.classList.remove('show');
+    }
+
+    // 圖片燈箱放大
+    function openImageModal(src, alt) {
+      const modal = document.getElementById('imgModal');
+      const img = document.getElementById('imgModalSrc');
+      const cap = document.getElementById('imgModalCaption');
+      if (modal && img) {
+        img.src = src;
+        img.alt = alt || '';
+        if (cap) cap.innerText = alt || '';
+        modal.classList.add('active');
+      }
+    }
+
+    function closeImageModal() {
+      const modal = document.getElementById('imgModal');
+      if (modal) modal.classList.remove('active');
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeImageModal();
+    });
+
+    // 畫筆功能
+    function togglePenMode() {
+      penMode = !penMode;
+      document.body.classList.toggle('pen-active', penMode);
+      const btn = document.getElementById('penBtn');
+      const pop = document.getElementById('penOptions');
+      if (btn) btn.classList.toggle('active', penMode);
+      if (pop) pop.style.display = penMode ? 'flex' : 'none';
+    }
+
+    function setPenColor(color, dot) {
+      penColor = color;
+      document.querySelectorAll('.pen-color-dot').forEach(d => d.classList.remove('active'));
+      if (dot) dot.classList.add('active');
+    }
+
+    function clearCurrentCanvas() {
+      document.querySelectorAll('.drawing-canvas').forEach(canvas => {
+        const ctx = canvas.getContext('2d');
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      });
+    }
+
+    // 初始化畫布
+    function initCanvases() {
+      document.querySelectorAll('.page').forEach(page => {
+        const canvas = page.querySelector('.drawing-canvas');
+        if (!canvas) return;
+
+        function resize() {
+          const rect = page.getBoundingClientRect();
+          canvas.width = rect.width;
+          canvas.height = rect.height;
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        const ctx = canvas.getContext('2d');
+        let isDrawing = false;
+        let lastX = 0;
+        let lastY = 0;
+
+        canvas.addEventListener('mousedown', e => {
+          if (!penMode) return;
+          isDrawing = true;
+          const rect = canvas.getBoundingClientRect();
+          lastX = e.clientX - rect.left;
+          lastY = e.clientY - rect.top;
+        });
+
+        canvas.addEventListener('mousemove', e => {
+          if (!isDrawing || !penMode) return;
+          const rect = canvas.getBoundingClientRect();
+          const curX = e.clientX - rect.left;
+          const curY = e.clientY - rect.top;
+
+          ctx.beginPath();
+          ctx.strokeStyle = penColor;
+          ctx.lineWidth = penSize * 4;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.moveTo(lastX, lastY);
+          ctx.lineTo(curX, curY);
+          ctx.stroke();
+
+          lastX = curX;
+          lastY = curY;
+        });
+
+        window.addEventListener('mouseup', () => { isDrawing = false; });
+      });
+    }
+
+    document.addEventListener('click', e => {
+      const m = document.getElementById('tocMenu');
+      if (m && !e.target.closest('#tocMenu') && !e.target.closest('.tb-btn')) {
+        m.classList.remove('show');
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      initCanvases();
+
+      // 為全書所有圖片綁定放大模態窗
+      document.querySelectorAll('.page img').forEach(img => {
+        img.addEventListener('click', e => {
+          if (penMode) return;
+          e.stopPropagation();
+          openImageModal(img.src, img.alt);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
