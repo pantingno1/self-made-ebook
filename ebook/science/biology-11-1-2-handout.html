@@ -10,123 +10,39 @@
   <meta name="ebook:pages" content="21">
   <meta name="ebook:summary" content="高中選修生物（一）1-2 細胞的構造與功能 旗艦互動講義（全21頁 舒展大字版，含44張全彩高解析顯微與立體解剖圖、題題詳細解析與手寫作答框）。核心內容包含：1-2.1 細胞膜研究史（歐弗頓、戈特、戴夫森三明治、羅伯森、弗萊細胞融合、辛格流體鑲嵌模型）、細胞膜成分（磷脂雙層、運輸/受體/酵素/辨識蛋白、寡醣與膽固醇）、物質進出方式（簡單擴散、促進性擴散、主動運輸Na+-K+幫浦、胞吞胞吐）、滲透作用與動植物細胞高低張水分子變化、滲透壓與膨壓；1-2.2 細胞核（核膜、核孔、核質、核仁rRNA）；1-2.3 細胞質與胞器（內質網、高基氏體、溶體與細胞自噬諾獎、過氧化體、液泡、粒線體、葉綠體、細胞骨架微管微絲中間絲、中心體、核糖體、內膜系統路徑）；1-2.4 植物細胞壁與原生質絲；1-2.5 細胞構造功能整合與動植物原核全景比較；課後演練單選、多選及非選細胞構造題組全題解析。支援點擊顯答、答案全顯、四色塗鴉板書、圖片高解析彈窗放大檢視與雙模式純淨A4列印。">
   <style>
-    /* RESET & BASE */
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
     body {
+      margin: 0;
+      padding: 0;
       background: #f1f5f9;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
       color: #1e293b;
-      line-height: 1.55;
-      padding-top: 56px;
+      line-height: 1.6;
     }
 
-    /* CLASSROOM TOOLBAR */
-    .classroom-toolbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 48px;
-      background: #1e293b;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      padding: 0 16px;
-      z-index: 1000;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.25);
-    }
-    .tb-btn {
-      background: #334155;
-      color: #f8fafc;
-      border: 1px solid #475569;
-      padding: 5px 14px;
-      border-radius: 6px;
-      font-size: 13px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.15s ease;
-      text-decoration: none;
-    }
-    .tb-btn:hover { background: #475569; border-color: #64748b; }
-    .tb-btn.active { background: #0284c7; border-color: #38bdf8; font-weight: bold; }
-    .tb-btn.revealed { background: #16a34a; border-color: #4ade80; }
-
-    /* PEN PALETTE */
-    .pen-palette {
-      position: fixed;
-      top: 52px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
-      border-radius: 20px;
-      padding: 4px 12px;
-      display: none;
-      align-items: center;
-      gap: 10px;
-      z-index: 999;
-    }
-    .pen-color-dot {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      cursor: pointer;
-      border: 2px solid #fff;
-      box-shadow: 0 0 0 1px #cbd5e1;
-      transition: transform 0.15s;
-    }
-    .pen-color-dot:hover { transform: scale(1.2); }
-    .pen-color-dot.active { box-shadow: 0 0 0 2px #0284c7; transform: scale(1.15); }
-
-    /* JUMP MENU */
-    .toc-menu {
-      position: fixed;
-      top: 48px;
-      right: 16px;
-      background: #fff;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-      width: 280px;
-      max-height: 80vh;
-      overflow-y: auto;
-      padding: 8px 0;
-      display: none;
-      z-index: 1001;
-    }
-    .toc-menu.show { display: block; }
-    .toc-menu a {
-      display: block;
-      padding: 7px 16px;
-      font-size: 13px;
-      color: #334155;
-      text-decoration: none;
-      transition: background 0.12s;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .toc-menu a:hover { background: #f1f5f9; color: #0284c7; font-weight: 600; }
-
-    /* A4 PAGE SPEC */
+    /* A4 PAGE CONTAINER */
     .page {
       width: 210mm;
       min-height: 297mm;
       max-height: 297mm;
-      margin: 0 auto 20px;
+      margin: 14px auto;
+      padding: 13mm 15mm 12mm 15mm;
       background: #ffffff;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
-      padding: 13mm 15mm 11mm;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
       position: relative;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      page-break-after: always;
     }
     .page-content {
       flex: 1;
@@ -138,80 +54,84 @@
     /* HEADER & FOOTER */
     .page-header {
       border-bottom: 2px solid #0284c7;
-      padding-bottom: 4px;
+      padding-bottom: 5px;
       margin-bottom: 8px;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
     }
-    .title-main { font-size: 13pt; font-weight: bold; color: #0f172a; }
-    .subtitle { font-size: 9.5pt; color: #0284c7; font-weight: 600; }
+    .page-header .title-main {
+      font-size: 14.5pt;
+      font-weight: bold;
+      color: #0369a1;
+      letter-spacing: 0.5px;
+    }
+    .page-header .subtitle {
+      font-size: 11pt;
+      color: #64748b;
+      font-weight: 600;
+    }
     .page-footer {
       border-top: 1px solid #cbd5e1;
-      padding-top: 4px;
+      padding-top: 5px;
       margin-top: 6px;
       display: flex;
       justify-content: space-between;
-      font-size: 8.5pt;
-      color: #64748b;
+      align-items: center;
+      font-size: 10pt;
+      color: #94a3b8;
     }
 
-    /* SECTION & TYPOGRAPHY */
+    /* SECTION TITLES & BADGES */
     .section-title {
-      font-size: 11pt;
+      font-size: 13pt;
       font-weight: bold;
-      color: #0369a1;
-      background: #f0f9ff;
-      border-left: 4px solid #0284c7;
-      padding: 3px 8px;
-      margin: 5px 0 4px;
+      color: #0f172a;
+      background: #e0f2fe;
+      border-left: 5px solid #0284c7;
+      padding: 4px 11px;
+      margin: 5px 0;
       border-radius: 0 4px 4px 0;
     }
-    .subsection-title {
-      font-size: 10pt;
+    .sub-title {
+      font-size: 12pt;
       font-weight: bold;
-      color: #0f766e;
-      margin: 4px 0 2px;
+      color: #0369a1;
+      margin: 5px 0 3px 0;
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
     }
-
-    /* TABLES */
-    table.content-table {
-      width: 100%;
-      border-collapse: collapse;
+    .badge {
       font-size: 9.5pt;
-      line-height: 1.42;
-      margin: 4px 0;
-    }
-    table.content-table th, table.content-table td {
-      border: 1px solid #cbd5e1;
-      padding: 4px 7px;
-      vertical-align: middle;
-    }
-    table.content-table th {
-      background: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 4px;
       font-weight: bold;
-      color: #1e293b;
-      text-align: center;
+      display: inline-block;
     }
-    table.content-table tr:nth-child(even) td { background: #fafafa; }
+    .badge-primary { background: #0284c7; color: #fff; }
+    .badge-teal { background: #0d9488; color: #fff; }
+    .badge-amber { background: #d97706; color: #fff; }
+    .badge-indigo { background: #4f46e5; color: #fff; }
+    .badge-rose { background: #e11d48; color: #fff; }
 
-    /* CONCEPT BOXES & CALLOUTS */
+    /* CONCEPT BOXES & HIGHLIGHTS */
     .concept-box {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
       border-radius: 6px;
-      padding: 6px 10px;
-      margin: 4px 0;
-      font-size: 9.5pt;
-      line-height: 1.48;
+      padding: 8px 12px;
+      margin-bottom: 6px;
+      font-size: 11pt;
+      line-height: 1.62;
+    }
+    .concept-box p {
+      margin: 3px 0;
     }
     .concept-box.info {
-      background: #f0fdf4;
-      border-color: #bbf7d0;
-      color: #166534;
+      background: #eff6ff;
+      border-color: #bfdbfe;
+      color: #1e3a8a;
     }
     .concept-box.warn {
       background: #fffbeb;
@@ -223,12 +143,109 @@
       border-color: #e9d5ff;
       color: #6b21a8;
     }
+    .highlight-term {
+      font-weight: bold;
+      color: #0284c7;
+    }
+    .highlight-amber {
+      font-weight: bold;
+      color: #b45309;
+    }
+    .highlight-rose {
+      font-weight: bold;
+      color: #be123c;
+    }
 
-    /* GRID LAYOUTS */
+    /* INTERACTIVE ANSWER WORDS */
+    .ans-word {
+      display: inline-block;
+      min-width: 3.2em;
+      border-bottom: 2px solid #dc2626;
+      color: transparent;
+      text-align: center;
+      font-weight: bold;
+      padding: 0 4px;
+      cursor: pointer;
+      user-select: none;
+      transition: color 0.15s ease;
+      line-height: 1.25;
+    }
+    .ans-word:hover { background-color: #fee2e2; }
+    .ans-word.revealed,
+    body.show-all-answers .ans-word {
+      color: #dc2626 !important;
+      user-select: auto;
+    }
+
+    /* TABLES (data-table & table-container) */
+    .table-container {
+      margin: 5px 0;
+      overflow-x: auto;
+    }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.5pt;
+      line-height: 1.5;
+      text-align: left;
+    }
+    table.data-table th, table.data-table td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 8px;
+      vertical-align: middle;
+    }
+    table.data-table th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: bold;
+      text-align: center;
+    }
+    table.data-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    /* IMAGE CARDS (img-card) */
+    .img-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 6px;
+      margin: 4px 0;
+      text-align: center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+    }
+    .img-card img {
+      max-width: 100%;
+      max-height: 175px;
+      object-fit: contain;
+      cursor: zoom-in;
+      border-radius: 4px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .img-card img:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 0 2px #0284c7;
+    }
+    .img-caption {
+      font-size: 9.5pt;
+      color: #475569;
+      margin-top: 4px;
+      font-weight: 600;
+    }
+
+    /* SPLIT & GRID LAYOUTS */
+    .split-layout {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin: 4px 0;
+    }
+    .split-left { flex: 1.2; }
+    .split-right { flex: 0.95; }
     .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 10px;
       margin: 4px 0;
     }
     .grid-3 {
@@ -238,67 +255,37 @@
       margin: 4px 0;
     }
 
-    /* FIGURES & IMAGES */
-    .fig-card {
+    /* QA ITEMS & SOLUTIONS */
+    .qa-item {
+      background: #f8fafc;
       border: 1px solid #e2e8f0;
       border-radius: 6px;
-      background: #fff;
-      padding: 4px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
-    }
-    .fig-card img {
-      max-width: 100%;
-      height: auto;
-      object-fit: contain;
-      cursor: zoom-in;
-      border-radius: 4px;
-      transition: transform 0.15s, box-shadow 0.15s;
-    }
-    .fig-card img:hover {
-      box-shadow: 0 0 0 2px #0284c7;
-    }
-    .fig-caption {
-      font-size: 8.5pt;
-      color: #475569;
-      font-weight: bold;
-      margin-top: 3px;
-    }
-
-    /* INTERACTIVE ANSWER WORDS */
-    .ans-word {
-      display: inline-block;
-      min-width: 48px;
-      color: transparent;
-      border-bottom: 1.5px solid #0284c7;
-      text-align: center;
-      font-weight: bold;
-      padding: 0 4px;
+      padding: 8px 12px;
+      margin-bottom: 7px;
+      font-size: 11pt;
       cursor: pointer;
-      user-select: none;
-      transition: color 0.15s, background-color 0.15s;
+      position: relative;
+      transition: background-color 0.15s;
     }
-    .ans-word:hover { background-color: #e0f2fe; }
-    .ans-word.revealed,
-    body.show-all-answers .ans-word {
-      color: #dc2626 !important;
-      user-select: auto;
+    .qa-item:hover {
+      background: #f1f5f9;
+      border-color: #0284c7;
     }
-
-    /* QA BRACKETS FOR CHOICE QUESTIONS */
+    .qa-qstem {
+      font-weight: 500;
+      color: #0f172a;
+      margin-bottom: 4px;
+      line-height: 1.6;
+      font-size: 11.5pt;
+    }
     .qa-bracket {
-      display: inline-block;
-      color: transparent;
       font-weight: bold;
-      min-width: 28px;
-      text-align: center;
-      cursor: pointer;
-      border-bottom: 1px dashed #dc2626;
+      color: transparent;
       user-select: none;
+      display: inline-block;
+      min-width: 1.6em;
+      text-align: center;
+      border-bottom: 2px solid #dc2626;
       transition: color 0.15s;
     }
     .qa-bracket:hover { background-color: #fee2e2; }
@@ -307,66 +294,43 @@
       color: #dc2626 !important;
       user-select: auto;
     }
-
-    /* QUESTION ITEM & SOLUTION BOX */
-    .qa-item {
-      margin-bottom: 7px;
-      padding: 5px 8px;
-      background: #ffffff;
-      border-radius: 5px;
-      border-left: 3px solid transparent;
-      cursor: pointer;
-      transition: background 0.12s;
-    }
-    .qa-item:hover {
-      background: #f8fafc;
-      border-left-color: #0284c7;
-    }
-    .qa-qstem {
-      font-size: 10pt;
-      font-weight: 500;
-      color: #1e293b;
-      line-height: 1.5;
-    }
     .qa-options {
-      margin-top: 3px;
-      font-size: 9.5pt;
-      color: #334155;
-      line-height: 1.45;
+      margin: 4px 0 2px 14px;
+      line-height: 1.6;
+      font-size: 11pt;
       display: flex;
       flex-direction: column;
       gap: 2px;
     }
     .calc-solution {
       display: none;
-      margin-top: 5px;
-      padding: 6px 10px;
       background: #fef2f2;
-      border: 1px solid #fecaca;
-      border-radius: 4px;
-      font-size: 9pt;
+      border-left: 4px solid #ef4444;
+      padding: 7px 12px;
+      margin-top: 6px;
+      font-size: 10.5pt;
       color: #991b1b;
-      line-height: 1.45;
+      line-height: 1.58;
     }
     .calc-solution.revealed,
     body.show-all-answers .calc-solution {
-      display: block;
+      display: block !important;
     }
 
-    /* HANDWRITE ANSWER BOX (FOR ESSAY / P.21) */
+    /* ESSAY / HANDWRITE BOX */
     .ans-box-handwrite {
-      background: #ffffff;
+      background: #fff;
       border: 1px dashed #94a3b8;
       border-radius: 6px;
-      padding: 8px 12px;
-      margin-top: 6px;
-      min-height: 60px;
+      padding: 10px 14px;
+      margin-top: 8px;
+      min-height: 80px;
       cursor: pointer;
     }
     .ans-text-reveal {
       color: transparent;
-      font-size: 9.5pt;
-      line-height: 1.55;
+      font-size: 11.5pt;
+      line-height: 1.7;
       user-select: none;
       transition: color 0.15s;
     }
@@ -376,15 +340,148 @@
     .ans-box-handwrite.revealed .ans-text-reveal,
     body.show-all-answers .ans-box-handwrite .ans-text-reveal {
       color: #dc2626 !important;
-      font-weight: normal;
+      font-weight: bold;
       user-select: auto;
     }
-    .ans-box-handwrite.revealed .ans-text-reveal strong,
-    body.show-all-answers .ans-box-handwrite .ans-text-reveal strong {
-      font-weight: bold;
+
+    /* FULLSCREEN IMAGE MODAL */
+    .img-modal {
+      display: none;
+      position: fixed;
+      z-index: 99999;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(4px);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+    .img-modal.active { display: flex; }
+    .img-modal img {
+      max-width: 92vw;
+      max-height: 84vh;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      background: #fff;
+      padding: 6px;
+    }
+    .img-modal-caption {
+      color: #e2e8f0;
+      font-size: 12.5pt;
+      margin-top: 10px;
+      text-align: center;
+      font-weight: 500;
+    }
+    .img-modal-close {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      font-size: 30pt;
+      color: #fff;
+      cursor: pointer;
+      background: none;
+      border: none;
     }
 
-    /* CANVAS FOR PEN */
+    /* TOP INTERACTIVE TOOLBAR (CAPSULE STYLE LIKE 1-1) */
+    .classroom-toolbar {
+      position: fixed;
+      top: 10px;
+      right: 15px;
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 5px 12px;
+      border-radius: 30px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+      border: 1px solid #cbd5e1;
+    }
+    .tb-btn {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 20px;
+      padding: 4px 11px;
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #334155;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s;
+      text-decoration: none;
+    }
+    .tb-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .tb-btn.active, .tb-btn.revealed {
+      background: #0284c7;
+      color: #ffffff;
+      border-color: #0284c7;
+    }
+    .pen-palette {
+      display: none;
+      position: fixed;
+      top: 52px;
+      right: 90px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 20px;
+      padding: 5px 10px;
+      gap: 8px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+      z-index: 10001;
+    }
+    .pen-color-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1px #cbd5e1;
+    }
+    .pen-color-dot.active {
+      box-shadow: 0 0 0 2px #0284c7;
+    }
+    .toc-menu {
+      display: none;
+      position: fixed;
+      top: 52px;
+      right: 15px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 6px 0;
+      min-width: 290px;
+      max-height: 75vh;
+      overflow-y: auto;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+      z-index: 10001;
+    }
+    .toc-menu.show { display: block; }
+    .toc-menu a {
+      display: block;
+      padding: 7px 15px;
+      color: #334155;
+      text-decoration: none;
+      font-size: 10.5pt;
+      transition: background 0.12s;
+    }
+    .toc-menu a:hover {
+      background: #f1f5f9;
+      color: #0284c7;
+      font-weight: 600;
+    }
+
+    /* DRAWING CANVAS */
     .drawing-canvas {
       position: absolute;
       top: 0;
@@ -392,79 +489,33 @@
       width: 100%;
       height: 100%;
       pointer-events: none;
-      z-index: 100;
+      z-index: 500;
     }
     body.pen-active .drawing-canvas {
       pointer-events: auto;
       cursor: crosshair;
     }
 
-    /* IMAGE MODAL */
-    .img-modal {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(15, 23, 42, 0.88);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 2000;
-      padding: 24px;
-      cursor: zoom-out;
-    }
-    .img-modal.active { display: flex; }
-    .img-modal img {
-      max-width: 92vw;
-      max-height: 90vh;
-      object-fit: contain;
-      background: #ffffff;
-      padding: 8px;
-      border-radius: 8px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-    }
-    .img-modal-caption {
-      position: absolute;
-      bottom: 16px;
-      color: #f8fafc;
-      font-size: 14px;
-      background: rgba(0,0,0,0.6);
-      padding: 6px 16px;
-      border-radius: 20px;
-    }
-    .img-modal-close {
-      position: absolute;
-      top: 20px;
-      right: 24px;
-      color: #fff;
-      font-size: 32px;
-      background: none;
-      border: none;
-      cursor: pointer;
-    }
-
-    /* PRINT RULES */
+    /* PRINT STYLES */
     @media print {
       body {
-        background: #fff;
-        padding-top: 0;
+        background: #fff !important;
       }
-      .classroom-toolbar, .pen-palette, .toc-menu, .drawing-canvas, .img-modal {
+      .classroom-toolbar, .img-modal, .pen-palette, .toc-menu, .drawing-canvas {
         display: none !important;
       }
       .page {
         margin: 0 !important;
-        padding: 10mm 12mm 8mm !important;
-        page-break-after: always !important;
-        page-break-inside: avoid !important;
         box-shadow: none !important;
-        max-height: none !important;
+        border: none !important;
+        page-break-after: always !important;
+        break-after: page !important;
         height: 297mm !important;
+        max-height: 297mm !important;
+        padding: 12mm 15mm 10mm 15mm !important;
       }
       .ans-word {
         color: transparent !important;
-        border-bottom: 1px solid #000 !important;
       }
       .qa-bracket {
         color: transparent !important;
@@ -499,8 +550,8 @@
         <p><strong>🌟 細胞膜的核心定義：</strong>細胞膜（Cell membrane）為所有活細胞皆具備的構造，主要功能為分隔細胞內部與外部環境，維持內部恆定。細胞膜具有<span class="ans-word" onclick="toggleAns(this, event)">選擇性通透</span>（Selective permeability）的關鍵特性，能精密管制各種離子與營養物質進出細胞。</p>
       </div>
 
-      <div class="subsection-title">一、細胞膜構造的科學探索史 (一)</div>
-      <table class="content-table">
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 一、細胞膜構造的科學探索史 (一)</div>
+      <div class="table-container"><table class="data-table">
         <thead>
           <tr>
             <th style="width:14%;">年代</th>
@@ -529,16 +580,16 @@
             <td>推論脂質膜兩側覆蓋著親水性蛋白質，提出：<br>「<span class="ans-word" onclick="toggleAns(this, event)">蛋白質—脂質—蛋白質</span>」之<strong>三明治模型</strong></td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="grid-2" style="margin-top:6px;">
         <div class="concept-box">
           <div style="font-weight:bold; color:#0369a1; margin-bottom:3px;">🔬 戈特實驗的巧妙設計邏輯：</div>
-          <p style="font-size:9pt; line-height:1.45;">為何選擇成熟紅血球？因哺乳類成熟紅血球<strong>不含細胞核與其他膜狀胞器</strong>，萃取出的脂質 100% 來自細胞膜！若計算出的單分子脂質面積恰為細胞表面積的 <strong>2 倍</strong>，證明細胞膜必然由<strong>雙層脂質</strong>排列而成。</p>
+          <p style="font-size:10.5pt; line-height:1.45;">為何選擇成熟紅血球？因哺乳類成熟紅血球<strong>不含細胞核與其他膜狀胞器</strong>，萃取出的脂質 100% 來自細胞膜！若計算出的單分子脂質面積恰為細胞表面積的 <strong>2 倍</strong>，證明細胞膜必然由<strong>雙層脂質</strong>排列而成。</p>
         </div>
         <div class="concept-box">
           <div style="font-weight:bold; color:#b45309; margin-bottom:3px;">🥪 戴夫森三明治模型之假說核心：</div>
-          <p style="font-size:9pt; line-height:1.45;">戴夫森與丹尼爾利認為：親水性蛋白質像兩片土司般均勻平鋪於內外兩側表面，疏水性的脂雙層則像夾心內餡夾於正中間。但此模型無法解釋水溶性分子如何快速穿透，且忽略了膜蛋白在熱力學上的構型穩定度。</p>
+          <p style="font-size:10.5pt; line-height:1.45;">戴夫森與丹尼爾利認為：親水性蛋白質像兩片土司般均勻平鋪於內外兩側表面，疏水性的脂雙層則像夾心內餡夾於正中間。但此模型無法解釋水溶性分子如何快速穿透，且忽略了膜蛋白在熱力學上的構型穩定度。</p>
         </div>
       </div>
 
@@ -561,9 +612,9 @@
         <div class="subtitle">1-2.1 細胞膜特性與科學研究史 (二)</div>
       </div>
 
-      <div class="subsection-title">一、細胞膜構造的科學探索史 (二) 流體鑲嵌模型的誕生</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 一、細胞膜構造的科學探索史 (二) 流體鑲嵌模型的誕生</div>
 
-      <table class="content-table">
+      <div class="table-container"><table class="data-table">
         <thead>
           <tr>
             <th style="width:14%;">年代</th>
@@ -592,20 +643,20 @@
             <td>正式提出現今普遍公認的：<br>「<span class="ans-word" onclick="toggleAns(this, event)">流體鑲嵌模型</span>」<br>(Fluid Mosaic Model)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="grid-3" style="margin-top:6px;">
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/超薄切片觀察細胞膜構造.png" alt="羅伯森超薄切片電子顯微圖">
-          <div class="fig-caption">▲ 羅伯森 TEM 暗-明-暗軌道結構</div>
+          <div class="img-caption">▲ 羅伯森 TEM 暗-明-暗軌道結構</div>
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/細胞融合實驗.png" alt="人鼠細胞融合流動性實驗">
-          <div class="fig-caption">▲ 弗萊與埃丁人鼠細胞融合實驗</div>
+          <div class="img-caption">▲ 弗萊與埃丁人鼠細胞融合實驗</div>
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/冷凍蝕刻法.png" alt="冰凍蝕刻法剖析脂雙層內部">
-          <div class="fig-caption">▲ 辛格與尼克森冰凍蝕刻剖裂技術</div>
+          <div class="img-caption">▲ 辛格與尼克森冰凍蝕刻剖裂技術</div>
         </div>
       </div>
 
@@ -639,7 +690,7 @@
       <div class="grid-2" style="align-items:center;">
         <div class="concept-box">
           <div style="font-weight:bold; color:#0369a1; margin-bottom:2px;">1. 磷脂質（Phospholipid 脂雙層）：</div>
-          <ul style="margin-left:16px; font-size:9pt; line-height:1.45;">
+          <ul style="margin-left:16px; font-size:10.5pt; line-height:1.45;">
             <li><strong>兩性分子特性：</strong>具有親水性頭部（磷酸基）與疏水性尾部（兩條脂肪酸鏈）。在水溶液中自發排列成<strong>疏水端相對相接、親水端朝向內外兩側水溶液</strong>。</li>
             <li><strong>影響膜流動性的因素：</strong>
               <br>① <strong>不飽和脂肪酸比例：</strong>含雙鍵彎曲結構，比例愈高膜流動性愈<span class="ans-word" onclick="toggleAns(this, event)">大</span>（防凍）。
@@ -648,15 +699,15 @@
             <li><strong>生物膜統稱：</strong>核膜、內質網、高基氏體等膜構造與細胞膜構造基本相同，通稱<span class="ans-word" onclick="toggleAns(this, event)">生物膜</span>。</li>
           </ul>
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/細胞膜的流體鑲嵌模型.png" alt="細胞膜流體鑲嵌模型圖解">
-          <div class="fig-caption">▲ 圖 1-4 細胞膜的流體鑲嵌立體模型（點擊放大）</div>
+          <div class="img-caption">▲ 圖 1-4 細胞膜的流體鑲嵌立體模型（點擊放大）</div>
         </div>
       </div>
 
-      <div class="subsection-title">2. 膜蛋白的功能多樣性 (一)：運輸蛋白與受體蛋白</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 2. 膜蛋白的功能多樣性 (一)：運輸蛋白與受體蛋白</div>
 
-      <table class="content-table">
+      <div class="table-container"><table class="data-table">
         <thead>
           <tr>
             <th style="width:16%;">蛋白質種類</th>
@@ -667,7 +718,7 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong>運輸蛋白<br>(Transport)</strong><br><span style="font-size:8.5pt; color:#64748b;">(通道蛋白 / 載體蛋白)</span></td>
+            <td><strong>運輸蛋白<br>(Transport)</strong><br><span style="font-size:10pt; color:#64748b;">(通道蛋白 / 載體蛋白)</span></td>
             <td style="text-align:center;">
               <img src="../images/biology-11-1-2-handout/運輸蛋白.png" alt="運輸蛋白圖解" style="max-height:85px; width:auto; cursor:zoom-in;">
             </td>
@@ -696,7 +747,7 @@
             </td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="concept-box info" style="margin-top:4px;">
         <strong>🔑 關鍵觀念提點：</strong>脂溶性小分子（如固醇類性激素）可直接穿透細胞膜，其受體大多位於<strong>細胞質或細胞核內</strong>；而水溶性大分子激素（如胰島素、昇糖素）無法穿透脂雙層，其受體必然位於<strong>細胞膜表面</strong>！
@@ -717,9 +768,9 @@
         <div class="subtitle">1-2.1 細胞膜成分 (二) 酵素、辨識蛋白、醣類與膽固醇</div>
       </div>
 
-      <div class="subsection-title">2. 膜蛋白的功能多樣性 (二)：酵素蛋白與辨識蛋白</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 2. 膜蛋白的功能多樣性 (二)：酵素蛋白與辨識蛋白</div>
 
-      <table class="content-table">
+      <div class="table-container"><table class="data-table">
         <thead>
           <tr>
             <th style="width:16%;">蛋白質種類</th>
@@ -746,14 +797,14 @@
             <td>• <span class="ans-word" onclick="toggleAns(this, event)">ABO 血型抗原</span><br>• MHC 主要組織相容性複合物（器官移植排斥）</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="section-title">三、細胞膜的其他關鍵成分：醣類與膽固醇</div>
 
       <div class="grid-2">
         <div class="concept-box info">
           <div style="font-weight:bold; color:#0369a1; margin-bottom:2px;">🍬 醣類（寡醣 Oligosaccharides）：</div>
-          <ul style="margin-left:16px; font-size:9pt; line-height:1.45;">
+          <ul style="margin-left:16px; font-size:10.5pt; line-height:1.45;">
             <li><strong>分佈位置：</strong><span class="ans-word" onclick="toggleAns(this, event)">僅分佈於細胞外側面</span>（細胞膜內質網與高基氏體腔內糖基化後外翻）。</li>
             <li><strong>存在形式：</strong>與蛋白質結合為<strong>醣蛋白</strong>，或與磷脂結合為<strong>醣脂</strong>。</li>
             <li><strong>生理功能：</strong>參與細胞身分識別、免疫防禦、細胞黏附及防止機械摩擦保護細胞表面。</li>
@@ -761,7 +812,7 @@
         </div>
         <div class="concept-box warn">
           <div style="font-weight:bold; color:#b45309; margin-bottom:2px;">🧪 膽固醇（Cholesterol）：</div>
-          <ul style="margin-left:16px; font-size:9pt; line-height:1.45;">
+          <ul style="margin-left:16px; font-size:10.5pt; line-height:1.45;">
             <li><strong>分佈範圍：</strong><span class="ans-word" onclick="toggleAns(this, event)">僅存在於動物細胞膜</span>（植物、真菌與細菌膜無膽固醇）。</li>
             <li><strong>「溫度緩衝劑」效應：</strong>
               <br>• <strong>高溫時：</strong>限制磷脂分子的劇烈熱運動，<span class="ans-word" onclick="toggleAns(this, event)">降低流動性</span>，防止膜解體。
@@ -796,18 +847,18 @@
         <p><strong>🌟 小分子跨膜運輸的兩大準則：</strong>依據<strong>「是否消耗 ATP 能量」</strong>與<strong>「是否順著濃度梯度」</strong>，可劃分為<strong>被動運輸</strong>（順濃度、不耗能）與<strong>主動運輸</strong>（逆濃度、耗能、需幫浦蛋白）。凡依賴運輸蛋白協助者，其運輸速率隨濃度上升皆會出現<strong>「載體飽和現象」</strong>！</p>
       </div>
 
-      <div class="subsection-title">一、被動運輸 (Passive transport)：不消耗 ATP，順濃度梯度（高濃度 → 低濃度）</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 一、被動運輸 (Passive transport)：不消耗 ATP，順濃度梯度（高濃度 → 低濃度）</div>
 
       <div class="grid-2">
         <!-- 簡單擴散 -->
-        <div class="fig-card" style="text-align:left; padding:8px;">
+        <div class="img-card" style="text-align:left; padding:8px;">
           <div style="font-weight:bold; color:#0369a1; font-size:10.5pt; margin-bottom:4px; text-align:center;">
             1. 簡單擴散 (Simple diffusion)
           </div>
           <div style="text-align:center; margin-bottom:4px;">
             <img src="../images/biology-11-1-2-handout/簡單擴散.png" alt="簡單擴散圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:9pt; line-height:1.45; margin-left:14px;">
+          <ul style="font-size:10.5pt; line-height:1.45; margin-left:14px;">
             <li><strong>通透路徑：</strong>直接溶穿過磷脂質雙層之<strong>疏水性間隙</strong>。</li>
             <li><strong>運輸蛋白：</strong><span class="ans-word" onclick="toggleAns(this, event)">不需要任何蛋白質協助</span>。</li>
             <li><strong>特性：</strong>無專一性、無飽和現象，運輸速率與膜兩側濃度差呈<strong>線性正比</strong>。</li>
@@ -819,14 +870,14 @@
         </div>
 
         <!-- 促進性擴散 (通道蛋白) -->
-        <div class="fig-card" style="text-align:left; padding:8px;">
+        <div class="img-card" style="text-align:left; padding:8px;">
           <div style="font-weight:bold; color:#0f766e; font-size:10.5pt; margin-bottom:4px; text-align:center;">
             2. 促進性擴散—通道蛋白 (Channel protein)
           </div>
           <div style="text-align:center; margin-bottom:4px;">
             <img src="../images/biology-11-1-2-handout/促進性擴散-通道蛋白.png" alt="通道蛋白圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:9pt; line-height:1.45; margin-left:14px;">
+          <ul style="font-size:10.5pt; line-height:1.45; margin-left:14px;">
             <li><strong>通透路徑：</strong>由貫穿膜之蛋白質形成充滿水分的<strong>親水性通道</strong>。</li>
             <li><strong>運輸蛋白：</strong>通道蛋白（如離子通道、水孔蛋白）。</li>
             <li><strong>特性：</strong>具高度<strong>離子專一性</strong>（依離子大小與電荷過濾），部分具備開關閘門機制（受電位或神經傳導物控制）。</li>
@@ -855,18 +906,18 @@
         <div class="subtitle">1-2.1 物質進出 (二) 載體蛋白擴散 vs 耗能主動運輸</div>
       </div>
 
-      <div class="subsection-title">二、促進性擴散—載體蛋白 vs 耗能主動運輸 (Active transport)</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 二、促進性擴散—載體蛋白 vs 耗能主動運輸 (Active transport)</div>
 
       <div class="grid-2">
         <!-- 載體蛋白 -->
-        <div class="fig-card" style="text-align:left; padding:7px;">
+        <div class="img-card" style="text-align:left; padding:7px;">
           <div style="font-weight:bold; color:#0369a1; font-size:10pt; margin-bottom:3px; text-align:center;">
             促進性擴散—載體蛋白 (Carrier)
           </div>
           <div style="text-align:center; margin-bottom:3px;">
             <img src="../images/biology-11-1-2-handout/促進性擴散-載體蛋白.png" alt="載體蛋白圖解" style="max-height:90px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+          <ul style="font-size:10.5pt; line-height:1.42; margin-left:14px;">
             <li><strong>機制：</strong>溶質與專一性結合位點結合 → <strong>誘發載體構形翻轉</strong> → 將物質釋放至膜對側 → 載體恢復原狀。</li>
             <li><strong>特性：</strong>順濃度梯度、<strong>不消耗 ATP</strong>、具受質飽和現象。</li>
             <li><strong>運送物質：</strong><span class="ans-word" onclick="toggleAns(this, event)">葡萄糖、胺基酸</span>（紅血球吸收葡萄糖之 GLUT1 載體）。</li>
@@ -874,14 +925,14 @@
         </div>
 
         <!-- 主動運輸 -->
-        <div class="fig-card" style="text-align:left; padding:7px;">
+        <div class="img-card" style="text-align:left; padding:7px;">
           <div style="font-weight:bold; color:#b91c1c; font-size:10pt; margin-bottom:3px; text-align:center;">
             主動運輸 (Active transport) 幫浦蛋白
           </div>
           <div style="text-align:center; margin-bottom:3px;">
             <img src="../images/biology-11-1-2-handout/主動運輸.png" alt="主動運輸Na-K幫浦" style="max-height:90px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+          <ul style="font-size:10.5pt; line-height:1.42; margin-left:14px;">
             <li><strong>機制：</strong><span class="ans-word" onclick="toggleAns(this, event)">逆濃度梯度</span>（低 → 高），<strong>必須直接消耗 ATP</strong> 水解能量，驅動蛋白質構形改變進行泵送。</li>
             <li><strong>幫浦特質：</strong>幫浦蛋白本身即為<strong>ATP 水解酶</strong>。</li>
             <li><strong>生理意義：</strong>維持細胞內外巨大離子濃度差與靜止膜電位。</li>
@@ -889,10 +940,10 @@
         </div>
       </div>
 
-      <div class="subsection-title">三、主動運輸的代表性經典實例</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 三、主動運輸的代表性經典實例</div>
 
       <div class="grid-2" style="margin-top:2px;">
-        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+        <div class="concept-box" style="font-size:10.5pt; line-height:1.45;">
           <strong>1. 鈉鉀幫浦 (Na+-K+ pump)：</strong>
           <ul style="margin-left:16px; margin-top:2px;">
             <li>動物細胞最重要的跨膜幫浦，每消耗 1 分子 ATP：
@@ -903,8 +954,8 @@
           </ul>
         </div>
 
-        <div class="fig-card" style="flex-direction:row; justify-content:space-between; padding:6px;">
-          <div style="flex:1; text-align:left; font-size:9pt; line-height:1.42;">
+        <div class="img-card" style="flex-direction:row; justify-content:space-between; padding:6px;">
+          <div style="flex:1; text-align:left; font-size:10.5pt; line-height:1.42;">
             <strong>2. 質子幫浦 (H+ pump)：</strong>
             <p>植物、真菌、細菌細胞膜及粒線體內膜重要幫浦。利用 ATP 能量將 H+ 泵往胞外或膜間隙，建立<strong>跨膜質子濃度與電位梯度</strong>，作為次級共運輸的驅動力。</p>
           </div>
@@ -937,14 +988,14 @@
         <p><strong>🌟 大分子運輸本質：</strong>蛋白質、多醣、核酸、顆粒性病原體（細菌、病毒）無法穿過蛋白質通道，必須依賴<strong>細胞膜動態形變、包夾、融合與斷裂</strong>形成囊泡（Vesicle）進出細胞。全程皆<strong>需要消耗 ATP 能量</strong>！</p>
       </div>
 
-      <div class="subsection-title">一、胞吞作用 (Endocytosis)：物質由細胞膜包裹進入細胞</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 一、胞吞作用 (Endocytosis)：物質由細胞膜包裹進入細胞</div>
 
       <div class="grid-3">
         <!-- 吞噬作用 -->
-        <div class="fig-card">
-          <div style="font-weight:bold; color:#0369a1; font-size:9.5pt;">① 吞噬作用 (Phagocytosis)</div>
+        <div class="img-card">
+          <div style="font-weight:bold; color:#0369a1; font-size:11pt;">① 吞噬作用 (Phagocytosis)</div>
           <img src="../images/biology-11-1-2-handout/胞吞作用-吞噬作用.png" alt="吞噬作用圖解" style="max-height:88px; width:auto; cursor:zoom-in;">
-          <p style="font-size:8.5pt; text-align:left; line-height:1.38; margin-top:3px;">
+          <p style="font-size:10pt; text-align:left; line-height:1.38; margin-top:3px;">
             • <strong>對象：</strong>固體顆粒、細菌。<br>
             • <strong>特徵：</strong>細胞伸出<span class="ans-word" onclick="toggleAns(this, event)">偽足</span>包裹，形成大型吞噬泡（食泡），與<strong>溶體融合</strong>消化。<br>
             • <strong>實例：</strong>變形蟲攝食、巨噬細胞吞細菌。
@@ -952,10 +1003,10 @@
         </div>
 
         <!-- 胞飲作用 -->
-        <div class="fig-card">
-          <div style="font-weight:bold; color:#0f766e; font-size:9.5pt;">② 胞飲作用 (Pinocytosis)</div>
+        <div class="img-card">
+          <div style="font-weight:bold; color:#0f766e; font-size:11pt;">② 胞飲作用 (Pinocytosis)</div>
           <img src="../images/biology-11-1-2-handout/胞吞作用-胞飲作用.png" alt="胞飲作用圖解" style="max-height:88px; width:auto; cursor:zoom-in;">
-          <p style="font-size:8.5pt; text-align:left; line-height:1.38; margin-top:3px;">
+          <p style="font-size:10pt; text-align:left; line-height:1.38; margin-top:3px;">
             • <strong>對象：</strong>細胞外液及溶解之養分。<br>
             • <strong>特徵：</strong>細胞膜向內<strong>微小凹陷</strong>，非專一性吞入液滴。<br>
             • <strong>實例：</strong>小腸絨毛微血管內皮攝物、卵細胞攝取母體營養。
@@ -963,10 +1014,10 @@
         </div>
 
         <!-- 受體媒介胞吞 -->
-        <div class="fig-card">
-          <div style="font-weight:bold; color:#b45309; font-size:9.5pt;">③ 受體媒介胞吞作用</div>
+        <div class="img-card">
+          <div style="font-weight:bold; color:#b45309; font-size:11pt;">③ 受體媒介胞吞作用</div>
           <img src="../images/biology-11-1-2-handout/受體媒介胞吞作用.png" alt="受體媒介胞吞圖解" style="max-height:88px; width:auto; cursor:zoom-in;">
-          <p style="font-size:8.5pt; text-align:left; line-height:1.38; margin-top:3px;">
+          <p style="font-size:10pt; text-align:left; line-height:1.38; margin-top:3px;">
             • <strong>對象：</strong>特定低濃度大分子。<br>
             • <strong>特徵：</strong>具<strong>高度專一性膜受體</strong>，結合後引發被囊小泡內陷。<br>
             • <strong>實例：</strong>肝細胞攝取 LDL 膽固醇、流感病毒入侵宿主細胞。
@@ -977,7 +1028,7 @@
       <div class="subsection-title" style="margin-top:6px;">二、胞吐作用 (Exocytosis)：囊泡與細胞膜融合外排</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+        <div class="concept-box" style="font-size:10.5pt; line-height:1.45;">
           <strong>機制與作用流程：</strong>
           <ol style="margin-left:18px; margin-top:2px;">
             <li>細胞內高基氏體修飾加工後包裹大分子形成<strong>分泌囊泡</strong>。</li>
@@ -990,9 +1041,9 @@
           </div>
         </div>
 
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/胞吐作用.png" alt="胞吐作用圖解" style="max-height:115px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 胞吐作用動態融合機制（點擊放大）</div>
+          <div class="img-caption">▲ 胞吐作用動態融合機制（點擊放大）</div>
         </div>
       </div>
     </div>
@@ -1016,7 +1067,7 @@
       <div class="grid-2">
         <div class="concept-box info">
           <strong>💧 1. 滲透作用 (Osmosis) 定義：</strong>
-          <p style="font-size:9pt; line-height:1.45; margin-top:2px;">水分子通過<strong>選擇通透性膜（半透膜）</strong>的物理擴散現象。屬於被動運輸，<strong>不消耗 ATP</strong>。<br>
+          <p style="font-size:10.5pt; line-height:1.45; margin-top:2px;">水分子通過<strong>選擇通透性膜（半透膜）</strong>的物理擴散現象。屬於被動運輸，<strong>不消耗 ATP</strong>。<br>
           • <strong>移動方向：</strong>水多處（低溶質濃度 / 低滲透壓）&rarr; 水少處（高溶質濃度 / 高滲透壓）。</p>
           <div style="text-align:center; margin-top:4px;">
             <img src="../images/biology-11-1-2-handout/滲透作用.png" alt="滲透作用圖解" style="max-height:80px; width:auto; cursor:zoom-in;">
@@ -1028,17 +1079,17 @@
           <div style="text-align:center; margin-bottom:4px;">
             <img src="../images/biology-11-1-2-handout/水分子進出細胞方式.png" alt="水分子進出途徑圖解" style="max-height:80px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+          <ul style="font-size:10.5pt; line-height:1.42; margin-left:14px;">
             <li><strong>途徑 A 簡單擴散：</strong>穿透磷脂雙層間隙，<span class="ans-word" onclick="toggleAns(this, event)">速度緩慢</span>（水為極性分子）。</li>
             <li><strong>途徑 B 促進性擴散：</strong>經由<span class="ans-word" onclick="toggleAns(this, event)">水孔蛋白</span>（Aquaporin），<span class="ans-word" onclick="toggleAns(this, event)">速度極快</span>（紅血球、腎小管上皮再吸收水）。1988 年艾格瑞 (Peter Agre) 發現榮獲諾獎。</li>
           </ul>
         </div>
       </div>
 
-      <div class="subsection-title">3. 滲透壓 (Osmotic pressure) 與張力 (Tonicity) 的精準剖析</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 3. 滲透壓 (Osmotic pressure) 與張力 (Tonicity) 的精準剖析</div>
 
       <div class="grid-2">
-        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+        <div class="concept-box" style="font-size:10.5pt; line-height:1.45;">
           <strong>🧪 滲透壓定義與公式：</strong>
           <p>在 U 型管中以半透膜隔開，水分自低濃度側向高濃度側淨滲透，當達到動態平衡不再上升時，兩側液柱高度差產生之靜水壓稱為<strong>滲透壓（( P = h 	imes d )）</strong>。</p>
           <ul style="margin-left:16px; margin-top:2px;">
@@ -1047,9 +1098,9 @@
           </ul>
         </div>
 
-        <div class="concept-box warn" style="font-size:9pt; line-height:1.45;">
+        <div class="concept-box warn" style="font-size:10.5pt; line-height:1.45;">
           <strong>⚖️ 滲透壓 vs 張力關鍵區別（常考！）：</strong>
-          <table class="content-table" style="margin-top:2px; font-size:8.5pt;">
+          <div class="table-container"><table class="data-table" style="margin-top:2px; font-size:10pt;">
             <tr>
               <th>比較項目</th>
               <th>滲透壓 (Osmolarity)</th>
@@ -1065,8 +1116,8 @@
               <td>物理性水膠體壓力</td>
               <td>決定活細胞<strong>形狀與體積變化</strong></td>
             </tr>
-          </table>
-          <p style="margin-top:3px; font-size:8.5pt;">例：20%葡萄糖對2%蔗糖：若膜只通葡萄糖，葡萄糖側為高滲透壓，但對細胞卻是低張！但對細胞膜而言大部分溶質為大分子，故高滲透壓溶液多為高張溶液。</p>
+          </table></div>
+          <p style="margin-top:3px; font-size:10pt;">例：20%葡萄糖對2%蔗糖：若膜只通葡萄糖，葡萄糖側為高滲透壓，但對細胞卻是低張！但對細胞膜而言大部分溶質為大分子，故高滲透壓溶液多為高張溶液。</p>
         </div>
       </div>
 
@@ -1092,59 +1143,59 @@
 
       <div class="section-title">【主題 1-2.1】動植物細胞在不同張力溶液中的形態變化與膨壓</div>
 
-      <table class="content-table">
+      <div class="table-container"><table class="data-table">
         <thead>
           <tr>
             <th style="width:14%;">細胞類別</th>
-            <th style="width:28%;">等張溶液 (Isotonic)<br><span style="font-weight:normal; font-size:8pt;">胞外溶質濃度 = 胞內</span></th>
-            <th style="width:29%;">高張溶液 (Hypertonic)<br><span style="font-weight:normal; font-size:8pt;">胞外溶質濃度 > 胞內</span></th>
-            <th style="width:29%;">低張溶液 (Hypotonic)<br><span style="font-weight:normal; font-size:8pt;">胞外溶質濃度 < 胞內</span></th>
+            <th style="width:28%;">等張溶液 (Isotonic)<br><span style="font-weight:normal; font-size:11pt;">胞外溶質濃度 = 胞內</span></th>
+            <th style="width:29%;">高張溶液 (Hypertonic)<br><span style="font-weight:normal; font-size:11pt;">胞外溶質濃度 > 胞內</span></th>
+            <th style="width:29%;">低張溶液 (Hypotonic)<br><span style="font-weight:normal; font-size:11pt;">胞外溶質濃度 < 胞內</span></th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td style="font-weight:bold; text-align:center;">動物細胞<br><span style="font-size:8.5pt; color:#64748b;">(人類紅血球)</span></td>
+            <td style="font-weight:bold; text-align:center;">動物細胞<br><span style="font-size:10pt; color:#64748b;">(人類紅血球)</span></td>
             <td style="text-align:center;">
               <img src="../images/biology-11-1-2-handout/動物細胞等張溶液.png" alt="紅血球等張" style="max-height:50px; cursor:zoom-in;"><br>
               <strong>大小形態不變</strong><br>
-              <span style="font-size:8pt; color:#64748b;">(水進出速率相等)</span><br>
-              <span style="font-size:8pt; color:#0369a1;">人: 0.90% 生理鹽水</span>
+              <span style="font-size:11pt; color:#64748b;">(水進出速率相等)</span><br>
+              <span style="font-size:11pt; color:#0369a1;">人: 0.90% 生理鹽水</span>
             </td>
             <td style="text-align:center;">
               <img src="../images/biology-11-1-2-handout/動物細胞高張溶液.png" alt="紅血球高張" style="max-height:50px; cursor:zoom-in;"><br>
               <span class="ans-word" onclick="toggleAns(this, event)">萎縮皺縮</span><br>
-              <span style="font-size:8pt; color:#64748b;">(水淨流出胞外)</span><br>
-              <span style="font-size:8pt; color:#0369a1;">濃食鹽水</span>
+              <span style="font-size:11pt; color:#64748b;">(水淨流出胞外)</span><br>
+              <span style="font-size:11pt; color:#0369a1;">濃食鹽水</span>
             </td>
             <td style="text-align:center;">
               <img src="../images/biology-11-1-2-handout/動物細胞低張溶液.png" alt="紅血球低張" style="max-height:50px; cursor:zoom-in;"><br>
               <span class="ans-word" onclick="toggleAns(this, event)">膨脹破裂 (溶血)</span><br>
-              <span style="font-size:8pt; color:#64748b;">(無細胞壁保護)</span><br>
-              <span style="font-size:8pt; color:#0369a1;">純水或蒸餾水</span>
+              <span style="font-size:11pt; color:#64748b;">(無細胞壁保護)</span><br>
+              <span style="font-size:11pt; color:#0369a1;">純水或蒸餾水</span>
             </td>
           </tr>
           <tr>
-            <td style="font-weight:bold; text-align:center;">植物細胞<br><span style="font-size:8.5pt; color:#64748b;">(具堅韌細胞壁)</span></td>
+            <td style="font-weight:bold; text-align:center;">植物細胞<br><span style="font-size:10pt; color:#64748b;">(具堅韌細胞壁)</span></td>
             <td style="text-align:center;">
               <img src="../images/biology-11-1-2-handout/植物細胞等張溶液.png" alt="植物等張" style="max-height:50px; cursor:zoom-in;"><br>
               <strong>形態正常</strong><br>
-              <span style="font-size:8pt; color:#64748b;">膨壓 = 滲透壓</span>
+              <span style="font-size:11pt; color:#64748b;">膨壓 = 滲透壓</span>
             </td>
             <td style="text-align:center;">
               <img src="../images/biology-11-1-2-handout/植物細胞高張溶液.png" alt="植物高張" style="max-height:50px; cursor:zoom-in;"><br>
               <span class="ans-word" onclick="toggleAns(this, event)">質離 (原生質分離)</span><br>
-              <span style="font-size:8pt; color:#64748b;">細胞膜脫離細胞壁<br>膨壓驟降為 0</span>
+              <span style="font-size:11pt; color:#64748b;">細胞膜脫離細胞壁<br>膨壓驟降為 0</span>
             </td>
             <td style="text-align:center;">
               <img src="../images/biology-11-1-2-handout/植物細胞低張溶液.png" alt="植物低張" style="max-height:50px; cursor:zoom-in;"><br>
               <span class="ans-word" onclick="toggleAns(this, event)">膨脹但不破裂</span><br>
-              <span style="font-size:8pt; color:#64748b;">壁產生抵抗膨壓<br>草本植物主要支撐</span>
+              <span style="font-size:11pt; color:#64748b;">壁產生抵抗膨壓<br>草本植物主要支撐</span>
             </td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
-      <div class="subsection-title">二、課堂核心實戰即時練</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 二、課堂核心實戰即時練</div>
 
       <div class="qa-item" onclick="toggleItemAnswers(this, event)">
         <div class="qa-qstem">
@@ -1167,7 +1218,7 @@
         <div class="qa-qstem">
           2. 已知物質進出細胞方式有：A. 簡單擴散　B. 促進性擴散　C. 主動運輸　D. 胞吞作用　E. 胞吐作用；請回答下列物質運送對應方式：
         </div>
-        <div style="font-size:9.5pt; line-height:1.6; margin-left:14px; margin-top:2px;">
+        <div style="font-size:11pt; line-height:1.6; margin-left:14px; margin-top:2px;">
           (1) 氧氣自肺泡進入微血管血液中：【 <span class="ans-word" onclick="toggleAns(this, event)">A. 簡單擴散</span> 】<br>
           (2) 海帶細胞逆濃度吸收海水中的碘離子：【 <span class="ans-word" onclick="toggleAns(this, event)">C. 主動運輸</span> 】<br>
           (3) 葡萄糖自血液順濃度擴散進入一般細胞：【 <span class="ans-word" onclick="toggleAns(this, event)">B. 促進性擴散</span> 】<br>
@@ -1199,19 +1250,19 @@
       <div class="grid-2" style="align-items:center;">
         <div class="concept-box info">
           <strong>👑 細胞核的整體地位：</strong>
-          <p style="font-size:9pt; line-height:1.45; margin-top:2px;">
+          <p style="font-size:10.5pt; line-height:1.45; margin-top:2px;">
             真核細胞內部最大、最顯著的構造。保存了生物體絕大部分的遺傳物質（DNA），為細胞進行 <strong>DNA 複製</strong>與 <strong>RNA 轉錄</strong>的核心場所，嚴格主導細胞的生長、分化與一切生化代謝。
           </p>
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/細胞核.png" alt="細胞核精美結構圖" style="max-height:115px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 細胞核立體剖面與核孔電顯圖（點擊放大）</div>
+          <div class="img-caption">▲ 細胞核立體剖面與核孔電顯圖（點擊放大）</div>
         </div>
       </div>
 
-      <div class="subsection-title">細胞核的三大主要組成構造與生理功能剖析</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 細胞核的三大主要組成構造與生理功能剖析</div>
 
-      <table class="content-table">
+      <div class="table-container"><table class="data-table">
         <thead>
           <tr>
             <th style="width:16%;">結構項目</th>
@@ -1256,7 +1307,7 @@
             </td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="concept-box warn" style="margin-top:4px;">
         <strong>⚠️ 考試陷阱精析：</strong>核仁本身「<span class="ans-word" onclick="toggleAns(this, event)">不具備任何膜構造</span>」！成熟的核糖體是在<strong>細胞質</strong>中進行蛋白質轉譯時才將大、小次單元完全組裝結合，核仁內部僅負責合成 rRNA 及組裝次單元！
@@ -1283,14 +1334,14 @@
         <p><strong>🏭 細胞的蛋白質與脂質加工生產線：</strong>細胞質是進行新陳代謝的主要場所，內含胞器與細胞骨架。內質網與高基氏體是細胞內最繁忙的膜狀管道與修飾中心，主導分泌蛋白與膜成分的生成與轉運。</p>
       </div>
 
-      <div class="subsection-title">1. 內質網 (Endoplasmic reticulum, ER)：單層膜相通的扁囊與管狀網絡</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 1. 內質網 (Endoplasmic reticulum, ER)：單層膜相通的扁囊與管狀網絡</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/內質網.png" alt="粗糙與平滑內質網圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 粗糙內質網 (RER) 與平滑內質網 (SER)</div>
+          <div class="img-caption">▲ 粗糙內質網 (RER) 與平滑內質網 (SER)</div>
         </div>
-        <table class="content-table" style="font-size:8.8pt;">
+        <div class="table-container"><table class="data-table" style="font-size:10.5pt;">
           <tr>
             <th>比較項目</th>
             <th>粗糙內質網 (RER)</th>
@@ -1311,13 +1362,13 @@
             <td>胰臟外分泌細胞、漿細胞</td>
             <td>睪丸間質細胞、肝細胞、肌細胞</td>
           </tr>
-        </table>
+        </table></div>
       </div>
 
       <div class="subsection-title" style="margin-top:6px;">2. 高基氏體 (Golgi apparatus)：分泌物流水線之包裝與物流樞紐</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="concept-box" style="font-size:9pt; line-height:1.45;">
+        <div class="concept-box" style="font-size:10.5pt; line-height:1.45;">
           <strong>構造特徵與核心職責：</strong>
           <ul style="margin-left:16px; margin-top:2px;">
             <li>由一疊多層彼此分離的<strong>扁平膜囊</strong>所組成，周圍圍繞大量運輸囊泡。</li>
@@ -1329,9 +1380,9 @@
               <br>• 補充成為細胞膜的膜蛋白與膜脂質。</li>
           </ul>
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/高基氏體.png" alt="高基氏體囊泡修飾分選圖解" style="max-height:105px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 高基氏體結構與囊泡修飾分選（點擊放大）</div>
+          <div class="img-caption">▲ 高基氏體結構與囊泡修飾分選（點擊放大）</div>
         </div>
       </div>
     </div>
@@ -1356,29 +1407,29 @@
         <p><strong>♻️ 溶體基本特性：</strong>單層膜囊泡，由高基氏體反面出芽形成。內部含有 40 多種<strong>酸性水解酶</strong>（Acid hydrolases，最適 pH ≈ 4.5~5.0），膜上具有 H+ 幫浦將質子泵入維持酸性環境。若溶體破裂，細胞質（pH 7.2）可防止酵素過度失控水解自身細胞。</p>
       </div>
 
-      <div class="subsection-title">一、溶體的兩大經典生理功能</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 一、溶體的兩大經典生理功能</div>
 
       <div class="grid-2">
-        <div class="fig-card" style="text-align:left; padding:6px;">
+        <div class="img-card" style="text-align:left; padding:6px;">
           <div style="font-weight:bold; color:#0369a1; margin-bottom:2px; text-align:center;">
             1. 胞內消化 (Heterophagy)
           </div>
           <div style="text-align:center;">
             <img src="../images/biology-11-1-2-handout/溶體的功能.png" alt="溶體的功能胞內消化圖解" style="max-height:85px; width:auto; cursor:zoom-in;">
           </div>
-          <p style="font-size:8.5pt; line-height:1.4; margin-top:2px;">
+          <p style="font-size:10pt; line-height:1.4; margin-top:2px;">
             細胞經胞吞作用吞入養分顆粒或病原體形成食泡後，溶體與其融合形成次級溶體，將多醣、蛋白質等水解為單醣、胺基酸供細胞吸收，殘渣外排。
           </p>
         </div>
 
-        <div class="fig-card" style="text-align:left; padding:6px;">
+        <div class="img-card" style="text-align:left; padding:6px;">
           <div style="font-weight:bold; color:#0f766e; margin-bottom:2px; text-align:center;">
             2. 細胞自噬 (Autophagy) 與凋亡
           </div>
           <div style="text-align:center;">
             <img src="../images/biology-11-1-2-handout/細胞自噬作用.png" alt="細胞自噬作用圖解" style="max-height:85px; width:auto; cursor:zoom-in;">
           </div>
-          <p style="font-size:8.5pt; line-height:1.4; margin-top:2px;">
+          <p style="font-size:10pt; line-height:1.4; margin-top:2px;">
             細胞在饑餓或胞器老化時，內質網膜包裹老化粒線體形成<strong>自噬小體</strong>，與溶體融合後分解回收原料；胚胎發育時蝌蚪尾巴萎縮亦為溶體主導之計畫性凋亡。
           </p>
         </div>
@@ -1387,11 +1438,11 @@
       <div class="subsection-title" style="margin-top:6px;">二、溶體的形成與高基氏體流水線總整</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/溶體的形成.png" alt="溶體的形成全景圖解" style="max-height:95px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 溶體的水解酶來源與高基氏體出芽（點擊放大）</div>
+          <div class="img-caption">▲ 溶體的水解酶來源與高基氏體出芽（點擊放大）</div>
         </div>
-        <div class="concept-box purple" style="font-size:8.8pt; line-height:1.45;">
+        <div class="concept-box purple" style="font-size:10.5pt; line-height:1.45;">
           <strong>🏆 諾貝爾生醫獎亮點：</strong>
           <p>日本科學家<strong>大隅良典 (Yoshinori Ohsumi)</strong> 利用酵母菌作為遺傳模式生物，揭開調控細胞自噬關鍵基因機制，獲頒 <strong>2016 年諾貝爾生理醫學獎</strong>！自噬功能失調與帕金森氏症、阿茲海默症及腫瘤發生密切相關。</p>
           <div style="margin-top:4px; font-weight:bold; color:#b45309;">
@@ -1420,14 +1471,14 @@
 
       <div class="grid-2">
         <!-- 過氧化體 -->
-        <div class="fig-card" style="text-align:left; padding:6px;">
-          <div style="font-weight:bold; color:#0369a1; font-size:9.5pt; text-align:center;">
+        <div class="img-card" style="text-align:left; padding:6px;">
+          <div style="font-weight:bold; color:#0369a1; font-size:11pt; text-align:center;">
             過氧化體 (Peroxisome / 微粒體)
           </div>
           <div style="text-align:center;">
             <img src="../images/biology-11-1-2-handout/過氧化體.png" alt="過氧化體電顯圖" style="max-height:75px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:8.5pt; line-height:1.4; margin-left:14px; margin-top:2px;">
+          <ul style="font-size:10pt; line-height:1.4; margin-left:14px; margin-top:2px;">
             <li><strong>構造：</strong>單層膜囊泡，內含結晶狀酵素核心。</li>
             <li><strong>生化反應：</strong>氧化有機物產生具細胞毒性的 H2O2，再藉由<span class="ans-word" onclick="toggleAns(this, event)">過氧化氫酶</span>迅速分解為無害的 H2O 與 O2。</li>
             <li><strong>生理功能：</strong>肝細胞氧化分解長鏈脂肪酸與乙醇（解毒）；植物種子將脂肪酸轉化為醣類供發芽。</li>
@@ -1435,14 +1486,14 @@
         </div>
 
         <!-- 液泡 -->
-        <div class="fig-card" style="text-align:left; padding:6px;">
-          <div style="font-weight:bold; color:#0f766e; font-size:9.5pt; text-align:center;">
+        <div class="img-card" style="text-align:left; padding:6px;">
+          <div style="font-weight:bold; color:#0f766e; font-size:11pt; text-align:center;">
             液泡 (Vacuole)：單層液泡膜包被
           </div>
           <div style="text-align:center;">
             <img src="../images/biology-11-1-2-handout/液泡.png" alt="植物液泡與草履蟲伸縮泡" style="max-height:75px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:8.5pt; line-height:1.4; margin-left:14px; margin-top:2px;">
+          <ul style="font-size:10pt; line-height:1.4; margin-left:14px; margin-top:2px;">
             <li><strong>植物中央大液泡：</strong>成熟細胞佔據 90% 空間，儲存水分、花青素、代謝物，充水維持<span class="ans-word" onclick="toggleAns(this, event)">膨壓</span>支撐植物株。</li>
             <li><strong>淡水原生生物伸縮泡：</strong>如草履蟲之伸縮泡，以主動運輸方式逆滲透<span class="ans-word" onclick="toggleAns(this, event)">將過多水分排出體外</span>。</li>
           </ul>
@@ -1452,7 +1503,7 @@
       <div class="subsection-title" style="margin-top:6px;">雙層膜能量工廠：粒線體 (Mitochondria)</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="concept-box" style="font-size:8.8pt; line-height:1.45;">
+        <div class="concept-box" style="font-size:10.5pt; line-height:1.45;">
           <strong>構造組成與功能特點：</strong>
           <ul style="margin-left:16px; margin-top:2px;">
             <li><strong>雙層膜架構：</strong>外膜平整；內膜向內高度摺疊形成<strong>皺褶（Cristae）</strong>，極大增加電子傳遞鏈與 ATP 合成酶的附著表面積。</li>
@@ -1461,9 +1512,9 @@
             <li><strong>母系遺傳：</strong>受精卵之粒線體 100% 來自卵細胞。</li>
           </ul>
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/粒線體.png" alt="粒線體立體剖面與電顯圖" style="max-height:115px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 粒線體雙層膜與內膜皺褶結構（點擊放大）</div>
+          <div class="img-caption">▲ 粒線體雙層膜與內膜皺褶結構（點擊放大）</div>
         </div>
       </div>
     </div>
@@ -1485,11 +1536,11 @@
       <div class="section-title">【主題 1-2.3】雙層膜葉綠體與無膜細胞骨架系統</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/葉綠體.png" alt="葉綠體構造解剖圖" style="max-height:105px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 葉綠體類囊體基質結構（點擊放大）</div>
+          <div class="img-caption">▲ 葉綠體類囊體基質結構（點擊放大）</div>
         </div>
-        <div class="concept-box info" style="font-size:8.8pt; line-height:1.45;">
+        <div class="concept-box info" style="font-size:10.5pt; line-height:1.45;">
           <strong>🌱 葉綠體 (Chloroplast) 構造與光合作用：</strong>
           <ul style="margin-left:16px; margin-top:2px;">
             <li><strong>膜層構造：</strong>平整之外膜與內膜（皆為雙層磷脂質）。</li>
@@ -1501,7 +1552,7 @@
 
       <div class="subsection-title" style="margin-top:6px;">細胞骨架 (Cytoskeleton)：無膜蛋白質纖維三劍客</div>
 
-      <table class="content-table" style="font-size:8.5pt;">
+      <div class="table-container"><table class="data-table" style="font-size:10pt;">
         <thead>
           <tr>
             <th style="width:18%;">種類與外觀</th>
@@ -1546,7 +1597,7 @@
             </td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
     <div class="page-footer">
       <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
@@ -1567,14 +1618,14 @@
 
       <div class="grid-2">
         <!-- 中心體 -->
-        <div class="fig-card" style="text-align:left; padding:8px;">
+        <div class="img-card" style="text-align:left; padding:8px;">
           <div style="font-weight:bold; color:#0369a1; font-size:10pt; text-align:center; margin-bottom:4px;">
             1. 中心體 (Centrosome) 與中心粒
           </div>
           <div style="text-align:center; margin-bottom:4px;">
             <img src="../images/biology-11-1-2-handout/中心體.png" alt="中心體構造圖解" style="max-height:95px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+          <ul style="font-size:10.5pt; line-height:1.42; margin-left:14px;">
             <li><strong>組成結構：</strong>由<strong>兩個相互垂直的中心粒</strong>及周圍濃稠的微管組織蛋白質基質構成。</li>
             <li><strong>中心粒超微結構：</strong>由 <strong>9 組三聯體微管（9+0 排列）</strong>呈圓筒狀圍成。</li>
             <li><strong>生物分佈：</strong><span class="ans-word" onclick="toggleAns(this, event)">動物細胞及低等植物</span>（苔蘚、蕨類）所特有；高等種子植物缺乏中心體但仍具微管組織中心能形成紡錘絲！</li>
@@ -1583,14 +1634,14 @@
         </div>
 
         <!-- 核糖體 -->
-        <div class="fig-card" style="text-align:left; padding:8px;">
+        <div class="img-card" style="text-align:left; padding:8px;">
           <div style="font-weight:bold; color:#0f766e; font-size:10pt; text-align:center; margin-bottom:4px;">
             2. 核糖體 (Ribosome)：蛋白質合成車間
           </div>
           <div style="text-align:center; margin-bottom:4px;">
             <img src="../images/biology-11-1-2-handout/核糖體.png" alt="核糖體大小次單元" style="max-height:95px; width:auto; cursor:zoom-in;">
           </div>
-          <ul style="font-size:8.8pt; line-height:1.42; margin-left:14px;">
+          <ul style="font-size:10.5pt; line-height:1.42; margin-left:14px;">
             <li><strong>化學成分：</strong>由 <span class="ans-word" onclick="toggleAns(this, event)">rRNA 與蛋白質</span> 組裝而成，不具膜構造。</li>
             <li><strong>次單元結構：</strong>由一個<strong>大次單元</strong>與一個<strong>小次單元</strong>組合而成（在細胞質轉譯 mRNA 時才結合）。</li>
             <li><strong>兩大分佈類型比較：</strong>
@@ -1623,11 +1674,11 @@
       <div class="section-title">【主題 1-2.3】內膜系統 (Endomembrane system) 動態運輸網絡</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/內膜系統.png" alt="內膜系統動態圖解" style="max-height:120px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 內膜系統流水線與囊泡穿梭網絡（點擊放大）</div>
+          <div class="img-caption">▲ 內膜系統流水線與囊泡穿梭網絡（點擊放大）</div>
         </div>
-        <div class="concept-box info" style="font-size:8.8pt; line-height:1.45;">
+        <div class="concept-box info" style="font-size:10.5pt; line-height:1.45;">
           <strong>🏭 內膜系統的定義與運輸路徑：</strong>
           <p>真核細胞內部結構與功能密切協同、彼此藉由<strong>囊泡轉運或膜延續</strong>緊密連結的膜系統，如同流水線生產工廠：</p>
           <div style="background:#fff; padding:4px 8px; border-radius:4px; margin:4px 0; font-weight:bold; color:#0369a1; text-align:center;">
@@ -1690,7 +1741,7 @@
       <div class="section-title">【主題 1-2.4】細胞壁 (Cell wall) 與原生質絲 (Plasmodesmata)</div>
 
       <div class="grid-2" style="align-items:center;">
-        <div class="concept-box info" style="font-size:8.8pt; line-height:1.45;">
+        <div class="concept-box info" style="font-size:10.5pt; line-height:1.45;">
           <strong>🧱 細胞壁成分與全透性本質：</strong>
           <ul style="margin-left:16px; margin-top:2px;">
             <li><strong>各大類生物細胞壁化學成分比較：</strong>
@@ -1701,15 +1752,15 @@
             <li><strong>理化特性：</strong>具剛性保護、抗吸水脹破；為<strong>全通透性（孔洞大）</strong>，半透膜功能由細胞膜執行。</li>
           </ul>
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/植物細胞壁.png" alt="植物細胞壁與原生質絲超微結構" style="max-height:110px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 圖 1-9 植物細胞壁層級與原生質絲（點擊放大）</div>
+          <div class="img-caption">▲ 圖 1-9 植物細胞壁層級與原生質絲（點擊放大）</div>
         </div>
       </div>
 
-      <div class="subsection-title">初生壁、次生壁與中膠層之深度比較</div>
+      <div class="sub-title"><span class="badge badge-primary">重點</span> 初生壁、次生壁與中膠層之深度比較</div>
 
-      <table class="content-table" style="font-size:8.5pt;">
+      <div class="table-container"><table class="data-table" style="font-size:10pt;">
         <thead>
           <tr>
             <th style="width:16%;">比較項目</th>
@@ -1744,7 +1795,7 @@
             <td><strong>厚而堅硬</strong>（導管、石細胞特有）</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
 
       <div class="subsection-title" style="margin-top:4px;">課堂實戰演練：細胞壁核心觀念檢驗</div>
 
@@ -1778,7 +1829,7 @@
 
       <div class="section-title">【主題 1-2.5】細胞構造與功能的精密協同整合</div>
 
-      <div class="concept-box info" style="font-size:9pt; line-height:1.45;">
+      <div class="concept-box info" style="font-size:10.5pt; line-height:1.45;">
         <strong>🛡️ 巨噬細胞吞噬與分解細菌的五大構造協同流程（經典整合範例）：</strong>
         <ol style="margin-left:18px; margin-top:2px;">
           <li><strong>細胞膜辨識：</strong>細胞膜上的<span class="ans-word" onclick="toggleAns(this, event)">辨識蛋白 (受體)</span> 專一性結合細菌表面異物抗原。</li>
@@ -1791,7 +1842,7 @@
 
       <div class="subsection-title" style="margin-top:6px;">原核生物、真核植物與真核動物細胞全景大對決</div>
 
-      <table class="content-table" style="font-size:8.8pt;">
+      <div class="table-container"><table class="data-table" style="font-size:10.5pt;">
         <thead>
           <tr>
             <th style="width:16%;">比較構造</th>
@@ -1838,7 +1889,7 @@
             <td><span class="ans-word" onclick="toggleAns(this, event)">溶體、中心體</span></td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
     <div class="page-footer">
       <span>高中選修生物(一) 講義 1-2 細胞的構造與功能</span>
@@ -2050,7 +2101,7 @@
       <div class="section-title">【非選題：真核細胞構造立體解剖與功能大判讀】</div>
 
       <div class="grid-2" style="align-items:center; margin-bottom:4px;">
-        <div class="concept-box" style="font-size:9.2pt; line-height:1.5;">
+        <div class="concept-box" style="font-size:10.8pt; line-height:1.5;">
           <strong>題組背景說明：</strong><br>
           右圖為典型的真核植物細胞內部各種超微構造示意圖，各部位分別以代號 <strong>甲 ～ 庚</strong> 標註：<br>
           • <strong>甲：</strong>細胞核（含核膜與核仁）<br>
@@ -2061,16 +2112,16 @@
           • <strong>己：</strong>細胞膜<br>
           • <strong>庚：</strong>細胞壁
         </div>
-        <div class="fig-card">
+        <div class="img-card">
           <img src="../images/biology-11-1-2-handout/細胞構造試題.png" alt="細胞超微構造示意圖" style="max-height:130px; width:auto; cursor:zoom-in;">
-          <div class="fig-caption">▲ 真核細胞構造解剖示意圖（點擊放大）</div>
+          <div class="img-caption">▲ 真核細胞構造解剖示意圖（點擊放大）</div>
         </div>
       </div>
 
       <div class="qa-item" onclick="toggleSolution(this, event)">
         <div class="qa-qstem" style="font-size:10pt; line-height:1.75;">
           <div><strong>1. 請問此圖中標示的構造中，哪些「具有膜構造」（包括單層膜或雙層膜）？</strong></div>
-          <div style="color:#64748b; font-size:9pt; margin-left:14px;">（點擊下方空白手寫框即可顯示標準代號與膜層解析）</div>
+          <div style="color:#64748b; font-size:10.5pt; margin-left:14px;">（點擊下方空白手寫框即可顯示標準代號與膜層解析）</div>
           <div><strong>2. 請寫出圖中哪個構造負責分泌多醣成分以協助合成細胞壁？</strong></div>
           <div><strong>3. 請問圖中哪些構造負責協同合成細胞內的蛋白質並進行運輸和修飾？</strong></div>
           <div><strong>4. 哪些構造內部明確含有遺傳物質去氧核糖核酸 (DNA)？</strong></div>
@@ -2081,15 +2132,15 @@
           <div class="ans-text-reveal">
             <strong>【標準解答與深度觀念解析】：</strong><br>
             • <strong>第 1 題：</strong><span class="highlight-term">甲、乙、丙、丁、戊、己</span><br>
-            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（雙層膜：甲-細胞核、丁-粒線體、戊-葉綠體；單層膜：乙-內質網、丙-高基氏體、己-細胞膜。核糖體無膜，庚-細胞壁為細胞外產物非膜構造）</span><br><br>
+            <span style="font-size:10pt; font-weight:normal; color:#475569;">（雙層膜：甲-細胞核、丁-粒線體、戊-葉綠體；單層膜：乙-內質網、丙-高基氏體、己-細胞膜。核糖體無膜，庚-細胞壁為細胞外產物非膜構造）</span><br><br>
             • <strong>第 2 題：</strong><span class="highlight-term">丙（高基氏體）及 己（細胞膜上的纖維素合成酶複合體）</span><br>
-            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（高基氏體分泌囊泡運送果膠與多醣前驅物；細胞膜表面合成酶複合體合成纖維素微纖維）</span><br><br>
+            <span style="font-size:10pt; font-weight:normal; color:#475569;">（高基氏體分泌囊泡運送果膠與多醣前驅物；細胞膜表面合成酶複合體合成纖維素微纖維）</span><br><br>
             • <strong>第 3 題：</strong><span class="highlight-term">核糖體、乙（粗糙內質網）、丙（高基氏體）</span><br>
-            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（核糖體轉譯多肽鏈 &rarr; 粗糙內質網摺疊修飾並囊泡運送 &rarr; 高基氏體成熟修飾、分類與打包發送）</span><br><br>
+            <span style="font-size:10pt; font-weight:normal; color:#475569;">（核糖體轉譯多肽鏈 &rarr; 粗糙內質網摺疊修飾並囊泡運送 &rarr; 高基氏體成熟修飾、分類與打包發送）</span><br><br>
             • <strong>第 4 題：</strong><span class="highlight-term">甲（細胞核）、丁（粒線體）、戊（葉綠體）</span><br>
-            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（細胞核含染色質 DNA；粒線體基質與葉綠體基質均含有獨立之環狀雙股 DNA）</span><br><br>
+            <span style="font-size:10pt; font-weight:normal; color:#475569;">（細胞核含染色質 DNA；粒線體基質與葉綠體基質均含有獨立之環狀雙股 DNA）</span><br><br>
             • <strong>第 5 題：</strong><span class="highlight-term">細胞質基質、乙（粗糙內質網表面）、甲（細胞核核仁部位）、丁（粒線體基質）、戊（葉綠體基質）</span><br>
-            <span style="font-size:8.5pt; font-weight:normal; color:#475569;">（核仁負責合成次單元；內質網與細胞質為轉譯主要位置；半自主胞器基質內亦含 70S 核糖體）</span>
+            <span style="font-size:10pt; font-weight:normal; color:#475569;">（核仁負責合成次單元；內質網與細胞質為轉譯主要位置；半自主胞器基質內亦含 70S 核糖體）</span>
           </div>
         </div>
       </div>
