@@ -393,7 +393,7 @@
       gap: 6px;
       box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
     }
-    .pen-color-dot {
+    .color-dot {
       width: 18px;
       height: 18px;
       border-radius: 50%;
@@ -401,7 +401,7 @@
       border: 2px solid #fff;
       box-shadow: 0 0 0 1px #cbd5e1;
     }
-    .pen-color-dot.active {
+    .color-dot.active {
       box-shadow: 0 0 0 2px #0284c7;
     }
     .toc-menu {
@@ -481,6 +481,20 @@
         color: transparent !important;
       }
     }
+  
+    .size-picker { display: inline-flex; align-items: center; gap: 3px; margin-left: 4px; padding-left: 6px; border-left: 1px solid #cbd5e1; }
+    .size-btn { border: 1px solid #cbd5e1; background: #fff; color: #475569; font-size: 11px; font-weight: bold; padding: 2px 7px; border-radius: 10px; cursor: pointer; }
+    .size-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+  
+    /* Unified Pen Options Pill */
+    .pen-options { display: none; align-items: center; gap: 6px; background: #f8fafc; padding: 3px 8px; border-radius: 20px; border: 1px solid #cbd5e1; margin: 0 2px; position: static !important; transform: none !important; box-shadow: none !important; }
+    .color-picker { display: flex; align-items: center; gap: 5px; }
+    .color-dot { width: 17px; height: 17px; border-radius: 50%; cursor: pointer; display: inline-block; border: 1.5px solid rgba(0,0,0,0.18); transition: transform 0.12s; }
+    .color-dot:hover { transform: scale(1.15); }
+    .color-dot.active { transform: scale(1.18); box-shadow: 0 0 0 2px #0f172a; border-color: #fff; }
+    .size-picker { display: flex; align-items: center; gap: 3px; border-left: none !important; margin-left: 0 !important; padding-left: 0 !important; }
+    .size-btn { border: 1px solid #cbd5e1; background: #ffffff; color: #334155 !important; font-size: 11px; font-weight: bold; padding: 2px 7px; border-radius: 12px; cursor: pointer; line-height: 1.2; }
+    .size-btn.active { background: #0f172a !important; color: #ffffff !important; border-color: #0f172a !important; }
   </style>
 </head>
 <body>
@@ -1786,6 +1800,20 @@
     <button class="tb-btn" id="penBtn" onclick="togglePenMode()">
       ✏️ 畫筆
     </button>
+    <div class="pen-options" id="penOptions">
+      <div class="color-picker">
+        <span class="color-dot active" style="background:#facc15;" onclick="setPenColor('#facc15', this)" title="黃筆"></span>
+        <span class="color-dot" style="background:#ef4444;" onclick="setPenColor('#ef4444', this)" title="紅筆"></span>
+        <span class="color-dot" style="background:#3b82f6;" onclick="setPenColor('#3b82f6', this)" title="藍筆"></span>
+        <span class="color-dot" style="background:#10b981;" onclick="setPenColor('#10b981', this)" title="綠筆"></span>
+      </div>
+      <div style="width:1px;height:16px;background:#cbd5e1;margin:0 2px;"></div>
+      <div class="size-picker">
+        <button class="size-btn active" onclick="setPenSize(4, this)">細</button>
+        <button class="size-btn" onclick="setPenSize(10, this)">中</button>
+        <button class="size-btn" onclick="setPenSize(20, this)">粗</button>
+      </div>
+    </div>
     <button class="tb-btn" onclick="clearCurrentCanvas()">
       🧹 清除
     </button>
@@ -1798,12 +1826,7 @@
   </div>
 
   <!-- PEN PALETTE -->
-  <div class="pen-palette" id="penOptions">
-    <div class="pen-color-dot active" style="background:#facc15;" onclick="setPenColor('rgba(250, 204, 21, 0.45)', this)" title="螢光黃"></div>
-    <div class="pen-color-dot" style="background:#f87171;" onclick="setPenColor('rgba(248, 113, 113, 0.45)', this)" title="螢光紅"></div>
-    <div class="pen-color-dot" style="background:#60a5fa;" onclick="setPenColor('rgba(96, 165, 250, 0.45)', this)" title="螢光藍"></div>
-    <div class="pen-color-dot" style="background:#4ade80;" onclick="setPenColor('rgba(74, 222, 128, 0.45)', this)" title="螢光綠"></div>
-  </div>
+  
 
   <!-- TOC JUMP MENU -->
   <div class="toc-menu" id="tocMenu">
@@ -1836,8 +1859,8 @@
   <script>
     let allRevealed = false;
     let penMode = false;
-    let penColor = 'rgba(250, 204, 21, 0.45)';
-    let penSize = 3;
+    let penColor = '#facc15';
+    let penSize = 4;
 
     // 填空答案開關
     function toggleAns(el, e) {
@@ -1936,9 +1959,16 @@
 
     function setPenColor(color, dot) {
       penColor = color;
-      document.querySelectorAll('.pen-color-dot').forEach(d => d.classList.remove('active'));
+      document.querySelectorAll('.color-dot').forEach(d => d.classList.remove('active'));
       if (dot) dot.classList.add('active');
     }
+
+    function setPenSize(size, btn) {
+      penSize = size;
+      document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+
 
     function clearCurrentCanvas() {
       document.querySelectorAll('.drawing-canvas').forEach(canvas => {
@@ -1982,7 +2012,7 @@
 
           ctx.beginPath();
           ctx.strokeStyle = penColor;
-          ctx.lineWidth = penSize * 4;
+          ctx.lineWidth = penSize;
           ctx.lineCap = 'round';
           ctx.lineJoin = 'round';
           ctx.moveTo(lastX, lastY);
@@ -1994,6 +2024,38 @@
         });
 
         window.addEventListener('mouseup', () => { isDrawing = false; });
+
+        canvas.addEventListener('touchstart', e => {
+          if (!penMode) return;
+          e.preventDefault();
+          isDrawing = true;
+          const rect = canvas.getBoundingClientRect();
+          const t = e.touches[0];
+          lastX = t.clientX - rect.left;
+          lastY = t.clientY - rect.top;
+        }, { passive: false });
+
+        canvas.addEventListener('touchmove', e => {
+          if (!isDrawing || !penMode) return;
+          e.preventDefault();
+          const rect = canvas.getBoundingClientRect();
+          const t = e.touches[0];
+          const curX = t.clientX - rect.left;
+          const curY = t.clientY - rect.top;
+          ctx.beginPath();
+          ctx.strokeStyle = penColor;
+          ctx.lineWidth = penSize;
+          ctx.lineCap = 'round';
+          ctx.lineJoin = 'round';
+          ctx.moveTo(lastX, lastY);
+          ctx.lineTo(curX, curY);
+          ctx.stroke();
+          lastX = curX;
+          lastY = curY;
+        }, { passive: false });
+
+        canvas.addEventListener('touchend', () => { isDrawing = false; });
+
       });
     }
 

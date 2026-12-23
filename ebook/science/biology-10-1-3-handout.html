@@ -245,6 +245,16 @@
       .calc-workspace { display: none !important; }
       .q-item { background: transparent !important; border: none !important; padding: 2px 0 !important; }
     }
+  
+    /* Unified Pen Options Pill */
+    .pen-options { display: none; align-items: center; gap: 6px; background: #f8fafc; padding: 3px 8px; border-radius: 20px; border: 1px solid #cbd5e1; margin: 0 2px; position: static !important; transform: none !important; box-shadow: none !important; }
+    .color-picker { display: flex; align-items: center; gap: 5px; }
+    .color-dot { width: 17px; height: 17px; border-radius: 50%; cursor: pointer; display: inline-block; border: 1.5px solid rgba(0,0,0,0.18); transition: transform 0.12s; }
+    .color-dot:hover { transform: scale(1.15); }
+    .color-dot.active { transform: scale(1.18); box-shadow: 0 0 0 2px #0f172a; border-color: #fff; }
+    .size-picker { display: flex; align-items: center; gap: 3px; border-left: none !important; margin-left: 0 !important; padding-left: 0 !important; }
+    .size-btn { border: 1px solid #cbd5e1; background: #ffffff; color: #334155 !important; font-size: 11px; font-weight: bold; padding: 2px 7px; border-radius: 12px; cursor: pointer; line-height: 1.2; }
+    .size-btn.active { background: #0f172a !important; color: #ffffff !important; border-color: #0f172a !important; }
   </style>
 </head>
 <body>
@@ -283,6 +293,20 @@
     </button>
     <!-- 螢光筆/畫筆 -->
     <button class="tool-btn" id="penBtn" onclick="togglePenMode()" title="課堂螢光筆批註模式">✏️</button>
+    <div class="pen-options" id="penOptions">
+      <div class="color-picker">
+        <span class="color-dot active" style="background:#facc15;" onclick="setPenColor('#facc15', this)" title="黃筆"></span>
+        <span class="color-dot" style="background:#ef4444;" onclick="setPenColor('#ef4444', this)" title="紅筆"></span>
+        <span class="color-dot" style="background:#3b82f6;" onclick="setPenColor('#3b82f6', this)" title="藍筆"></span>
+        <span class="color-dot" style="background:#10b981;" onclick="setPenColor('#10b981', this)" title="綠筆"></span>
+      </div>
+      <div style="width:1px;height:16px;background:#cbd5e1;margin:0 2px;"></div>
+      <div class="size-picker">
+        <button class="size-btn active" onclick="setPenSize(4, this)">細</button>
+        <button class="size-btn" onclick="setPenSize(10, this)">中</button>
+        <button class="size-btn" onclick="setPenSize(20, this)">粗</button>
+      </div>
+    </div>
     <!-- 清除筆跡 -->
     <button class="tool-btn" onclick="clearAllDrawings()" title="清除本頁畫筆痕跡">🗑️</button>
     <!-- 列印 -->
@@ -290,17 +314,7 @@
   </div>
 
   <!-- 螢光筆選項盤 -->
-  <div class="pen-options no-print" id="penOptions">
-    <span style="font-size: 12px; font-weight: bold; color: #475569;">畫筆顏色：</span>
-    <div class="color-dot active" style="background: #facc15;" onclick="setPenColor('rgba(250, 204, 21, 0.45)', this)" title="螢光黃"></div>
-    <div class="color-dot" style="background: #f87171;" onclick="setPenColor('rgba(248, 113, 113, 0.45)', this)" title="螢光紅"></div>
-    <div class="color-dot" style="background: #60a5fa;" onclick="setPenColor('rgba(96, 165, 250, 0.45)', this)" title="螢光藍"></div>
-    <div class="color-dot" style="background: #4ade80;" onclick="setPenColor('rgba(74, 222, 128, 0.45)', this)" title="螢光綠"></div>
-    <span style="font-size: 12px; font-weight: bold; color: #475569; margin-left: 4px;">粗細：</span>
-    <button class="size-btn active" onclick="setPenSize(3, this)">細</button>
-    <button class="size-btn" onclick="setPenSize(6, this)">中</button>
-    <button class="size-btn" onclick="setPenSize(12, this)">粗</button>
-  </div>
+  
 
   <div class="pages-container">
 
@@ -1859,8 +1873,8 @@
   <script>
     let allRevealed = false;
     let penMode = false;
-    let penColor = 'rgba(250, 204, 21, 0.45)';
-    let penSize = 3;
+    let penColor = '#facc15';
+    let penSize = 4;
 
     // Toggle single answer word
     function toggleAns(el, e) {
